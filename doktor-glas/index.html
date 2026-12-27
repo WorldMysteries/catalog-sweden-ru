@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Доктор Глас — Яльмар Сёдерберг | Электронное издание</title>
+    <meta
+      name="description"
+      content="Роман-дневник Яльмара Сёдерберга «Доктор Глас» (1905): пять летних и осенних месяцев в Стокгольме, портреты героев, топография города, цитаты и личные закладки."
+    />
+    <meta property="og:title" content="Доктор Глас — Яльмар Сёдерберг" />
+    <meta
+      property="og:description"
+      content="Психологический роман-дневник о совести, одиночестве и стокгольмских белых ночах. Из библиотеки Untold Archive."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('dg_reader_prefs_v1') || '{}');
+          if (p.theme) document.documentElement.dataset.theme = p.theme;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="index.html" class="site-wordmark">Доктор Глас</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="june.html" class="site-nav-link">Дневник</a>
+          <a href="characters.html" class="site-nav-link">Герои</a>
+          <a href="places.html" class="site-nav-link">Стокгольм</a>
+          <a href="author.html" class="site-nav-link">Автор</a>
+          <a href="notes.html" class="site-nav-link">Заметки</a>
+        </nav>
+        <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+          <a href="june.html" class="header-action">Начать чтение</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-toggle-menu
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Frontispiece -->
+      <section class="book-hero">
+        <div class="book-hero-grid">
+          <div>
+            <p
+              class="font-sans-ui tabular-nums"
+              style="font-size:0.78rem;color:var(--ink-muted);letter-spacing:0.06em;margin:0 0 18px;"
+            >
+              Яльмар Сёдерберг · 1905 · Стокгольм
+            </p>
+            <h1
+              class="font-display"
+              style="font-size:clamp(2.8rem,5.4vw,4.6rem);font-weight:500;line-height:1.02;letter-spacing:-0.02em;margin:0 0 20px;color:var(--ink);"
+            >
+              Доктор Глас
+            </h1>
+            <p
+              class="font-serif-body"
+              style="font-size:1.12rem;line-height:1.72;color:var(--ink-secondary);max-width:48ch;margin:0 0 32px;"
+            >
+              Тайный дневник стокгольмского врача Тюко Габриэля Гласа — от первых белых ночей июня до первого октябрьского снега. Тихая исповедь человека, который слишком долго наблюдал за чужими жизнями, прежде чем решился изменить одну из них.
+            </p>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+              <span id="continue-reading-slot">
+                <a href="june.html" class="header-action" style="padding:12px 24px;font-size:0.9rem;">
+                  Читать с первой страницы
+                </a>
+              </span>
+              <button
+                type="button"
+                data-open-settings
+                class="header-action header-action-ghost"
+                style="padding:12px 20px;font-size:0.9rem;"
+              >
+                Настроить чтение
+              </button>
+              <button
+                type="button"
+                data-open-search
+                class="site-nav-link"
+                style="background:none;border:0;cursor:pointer;padding:10px 6px;"
+              >
+                Поиск по книге
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <figure style="margin:0;">
+              <div class="hero-frame" style="aspect-ratio:16/10;">
+                <img
+                  src="src/assets/images/hero_stockholm_twilight_1798393830718.jpg"
+                  alt="Набережная Норрстрём и каменный мост в Стокгольме в бледных летних сумерках 1905 года"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">
+                Норрстрём и каменные своды старого Стокгольма в июньских сумерках.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table of Contents: Five Months of the Diary -->
+      <section class="page-container" style="padding-top:72px;padding-bottom:64px;">
+        <div
+          style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--border-strong);"
+        >
+          <h2
+            class="font-display"
+            style="font-size:clamp(1.85rem,3vw,2.5rem);font-weight:500;margin:0;color:var(--ink);"
+          >
+            Содержание дневника
+          </h2>
+          <p class="font-sans-ui tabular-nums" style="margin:0;font-size:0.82rem;color:var(--ink-muted);">
+            Пять тетрадей · 12 июня — 7 октября
+          </p>
+        </div>
+
+        <div>
+          <a href="june.html" class="chapter-row">
+            <span class="font-display tabular-nums" style="font-size:1.45rem;color:var(--ink-muted);">I</span>
+            <div>
+              <div class="font-display" style="font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);">
+                Июнь
+              </div>
+              <div class="font-sans-ui tabular-nums" style="font-size:0.8rem;color:var(--ink-muted);margin-top:4px;">
+                12 — 30 июня · 6 записей
+              </div>
+            </div>
+            <p class="font-serif-body" style="margin:0;font-size:0.95rem;line-height:1.6;color:var(--ink-secondary);">
+              Раннее стокгольмское лето, бессонные белые ночи, визит пастора Грегориуса и вечерняя исповедь Хельги.
+            </p>
+            <div class="font-sans-ui tabular-nums" style="font-size:0.78rem;color:var(--ink-muted);white-space:nowrap;">
+              <span data-chapter-progress="june.html">11 мин</span>
+            </div>
+          </a>
+
+          <a href="july.html" class="chapter-row">
+            <span class="font-display tabular-nums" style="font-size:1.45rem;color:var(--ink-muted);">II</span>
+            <div>
+              <div class="font-display" style="font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);">
+                Июль
+              </div>
+              <div class="font-sans-ui tabular-nums" style="font-size:0.8rem;color:var(--ink-muted);margin-top:4px;">
+                3 — 29 июля · 7 записей
+              </div>
+            </div>
+            <p class="font-serif-body" style="margin:0;font-size:0.95rem;line-height:1.6;color:var(--ink-secondary);">
+              Тайные прогулки у Страндвэген, мучительный вопрос о врачебной чести и первая тихая мысль о неизбежном шаге.
+            </p>
+            <div class="font-sans-ui tabular-nums" style="font-size:0.78rem;color:var(--ink-muted);white-space:nowrap;">
+              <span data-chapter-progress="july.html">12 мин</span>
+            </div>
+          </a>
+
+          <a href="august.html" class="chapter-row">
+            <span class="font-display tabular-nums" style="font-size:1.45rem;color:var(--ink-muted);">III</span>
+            <div>
+              <div class="font-display" style="font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);">
+                Август
+              </div>
+              <div class="font-sans-ui tabular-nums" style="font-size:0.8rem;color:var(--ink-muted);margin-top:4px;">
+                2 — 30 августа · 7 записей
+              </div>
+            </div>
+            <p class="font-serif-body" style="margin:0;font-size:0.95rem;line-height:1.6;color:var(--ink-secondary);">
+              Возвращение пастора с вод, знойный вечер в саду Бернс, столик на террасе кафе и гроза над озером Меларен.
+            </p>
+            <div class="font-sans-ui tabular-nums" style="font-size:0.78rem;color:var(--ink-muted);white-space:nowrap;">
+              <span data-chapter-progress="august.html">13 мин</span>
+            </div>
+          </a>
+
+          <a href="september.html" class="chapter-row">
+            <span class="font-display tabular-nums" style="font-size:1.45rem;color:var(--ink-muted);">IV</span>
+            <div>
+              <div class="font-display" style="font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);">
+                Сентябрь
+              </div>
+              <div class="font-sans-ui tabular-nums" style="font-size:0.8rem;color:var(--ink-muted);margin-top:4px;">
+                4 — 28 сентября · 6 записей
+              </div>
+            </div>
+            <p class="font-serif-body" style="margin:0;font-size:0.95rem;line-height:1.6;color:var(--ink-secondary);">
+              Траур у церкви Святого Якоба, неожиданная лёгкость осени, встреча с Класом Рекке и прозрение без иллюзий.
+            </p>
+            <div class="font-sans-ui tabular-nums" style="font-size:0.78rem;color:var(--ink-muted);white-space:nowrap;">
+              <span data-chapter-progress="september.html">11 мин</span>
+            </div>
+          </a>
+
+          <a href="october.html" class="chapter-row" style="border-bottom:1px solid var(--border-strong);">
+            <span class="font-display tabular-nums" style="font-size:1.45rem;color:var(--ink-muted);">V</span>
+            <div>
+              <div class="font-display" style="font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);">
+                Октябрь
+              </div>
+              <div class="font-sans-ui tabular-nums" style="font-size:0.8rem;color:var(--ink-muted);margin-top:4px;">
+                1 — 7 октября · 4 записи
+              </div>
+            </div>
+            <p class="font-serif-body" style="margin:0;font-size:0.95rem;line-height:1.6;color:var(--ink-secondary);">
+              Холодный балтийский ветер, тишина пустого кабинета и последний вечер перед приходом зимы.
+            </p>
+            <div class="font-sans-ui tabular-nums" style="font-size:0.78rem;color:var(--ink-muted);white-space:nowrap;">
+              <span data-chapter-progress="october.html">8 мин</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Editorial Quote Break -->
+      <section class="page-container" style="padding-top:16px;padding-bottom:64px;">
+        <blockquote class="pull-quote" style="max-width:780px;padding:40px 16px;">
+          «Мы хотим, чтобы нас любили; если же нет — чтобы нами восхищались; если же нет — чтобы нас боялись; если же нет — чтобы нас ненавидели и презирали.»
+          <cite class="pull-quote-cite">Из дневника Тюко Габриэля Гласа · Стокгольм, 1905</cite>
+        </blockquote>
+      </section>
+
+      <!-- Secondary Archival Sections (3-column editorial index) -->
+      <section class="page-container" style="padding-bottom:48px;">
+        <div
+          style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;border-top:1px solid var(--border);padding-top:48px;"
+        >
+          <div>
+            <p class="font-sans-ui" style="font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:0 0 10px;">
+              Материалы издания
+            </p>
+            <h3 class="font-display" style="font-size:1.8rem;font-weight:500;margin:0 0 12px;">
+              <a href="characters.html" style="color:var(--ink);text-decoration:none;">Действующие лица</a>
+            </h3>
+            <p class="font-serif-body" style="font-size:0.94rem;line-height:1.65;color:var(--ink-secondary);margin:0 0 16px;">
+              Подробные психологические портреты доктора Гласа, пастора Грегориуса, Хельги, Класа Рекке и друзей из стокгольмского круга.
+            </p>
+            <a href="characters.html" class="site-nav-link" style="color:var(--accent);font-weight:600;">Открыть портреты →</a>
+          </div>
+
+          <div>
+            <p class="font-sans-ui" style="font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:0 0 10px;">
+              Топография романа
+            </p>
+            <h3 class="font-display" style="font-size:1.8rem;font-weight:500;margin:0 0 12px;">
+              <a href="places.html" style="color:var(--ink);text-decoration:none;">Стокгольм 1905 года</a>
+            </h3>
+            <p class="font-serif-body" style="font-size:0.94rem;line-height:1.65;color:var(--ink-secondary);margin:0 0 16px;">
+              Карта-схема центра города и прогулка по маршрутам дневника: от Норрстрёма и Кунгстрэдгорден до тихой церкви Святого Якоба.
+            </p>
+            <a href="places.html" class="site-nav-link" style="color:var(--accent);font-weight:600;">Изучить карту →</a>
+          </div>
+
+          <div>
+            <p class="font-sans-ui" style="font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:0 0 10px;">
+              Писатель и время
+            </p>
+            <h3 class="font-display" style="font-size:1.8rem;font-weight:500;margin:0 0 12px;">
+              <a href="author.html" style="color:var(--ink);text-decoration:none;">Яльмар Сёдерберг</a>
+            </h3>
+            <p class="font-serif-body" style="font-size:0.94rem;line-height:1.65;color:var(--ink-secondary);margin:0 0 16px;">
+              Очерк жизни автора, история создания книги и бурная полемика, которую «Доктор Глас» вызвал в шведской прессе осенью 1905 года.
+            </p>
+            <a href="author.html" class="site-nav-link" style="color:var(--accent);font-weight:600;">Читать биографию →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Triptych of the Novel's Seasons -->
+      <section class="page-container" style="padding-top:24px;padding-bottom:32px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;">
+          <a href="june.html" style="text-decoration:none;color:inherit;">
+            <div style="aspect-ratio:4/3;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--bg-surface);">
+              <img
+                src="src/assets/images/cover_june_clinic_1798393831586.jpg"
+                alt="Открытый дневник и склянки в кабинете врача у светлого июньского окна"
+                style="width:100%;height:100%;object-fit:cover;display:block;"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="figure-caption" style="font-style:normal;font-family:var(--font-sans);color:var(--ink-secondary);">
+              Кабинет врача · Июньские тетради
+            </div>
+          </a>
+
+          <a href="august.html" style="text-decoration:none;color:inherit;">
+            <div style="aspect-ratio:4/3;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--bg-surface);">
+              <img
+                src="src/assets/images/cover_august_terrace_1798393832410.jpg"
+                alt="Пустая терраса кафе над водой в поздних августовских сумерках"
+                style="width:100%;height:100%;object-fit:cover;display:block;"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="figure-caption" style="font-style:normal;font-family:var(--font-sans);color:var(--ink-secondary);">
+              Терраса над водой · Августовская развязка
+            </div>
+          </a>
+
+          <a href="october.html" style="text-decoration:none;color:inherit;">
+            <div style="aspect-ratio:4/3;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--bg-surface);">
+              <img
+                src="src/assets/images/cover_october_snow_1798393832499.jpg"
+                alt="Первый снег над тихой мостовой Стокгольма в свете уличных фонарей"
+                style="width:100%;height:100%;object-fit:cover;display:block;"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="figure-caption" style="font-style:normal;font-family:var(--font-sans);color:var(--ink-secondary);">
+              Первый снег · Октябрьский финал
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="footer-grid">
+          <div>
+            <div class="font-display" style="font-size:1.5rem;color:var(--ink);font-weight:500;margin-bottom:10px;">
+              Доктор Глас
+            </div>
+            <p style="margin:0;line-height:1.65;max-width:46ch;">
+              Издание из библиотеки
+              <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer" class="footer-archive-link">Untold Archive</a>
+              — каталог нерассказанных историй: тайны, расследования, космос, кино.
+            </p>
+            <p style="margin:8px 0 0;">
+              <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer" class="footer-archive-link">UntoldArchive.com/ru</a>
+            </p>
+          </div>
+          <div>
+            <div style="font-weight:600;color:var(--ink);margin-bottom:10px;">Части дневника</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <a href="june.html" class="footer-link">I. Июнь</a>
+              <a href="july.html" class="footer-link">II. Июль</a>
+              <a href="august.html" class="footer-link">III. Август</a>
+              <a href="september.html" class="footer-link">IV. Сентябрь</a>
+              <a href="october.html" class="footer-link">V. Октябрь</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-weight:600;color:var(--ink);margin-bottom:10px;">Разделы</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <a href="characters.html" class="footer-link">Действующие лица</a>
+              <a href="places.html" class="footer-link">Стокгольм 1905 года</a>
+              <a href="author.html" class="footer-link">Яльмар Сёдерберг</a>
+              <a href="notes.html" class="footer-link">Цитаты и закладки</a>
+              <a href="about.html" class="footer-link">О книге и издании</a>
+            </div>
+          </div>
+        </div>
+        <div style="padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.78rem;color:var(--ink-muted);">
+          <span>Яльмар Сёдерберг · «Доктор Глас» (1905)</span>
+          <span>Untold Archive — каталог нерассказанных историй</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/reader.js"></script>
+  </body>
+</html>

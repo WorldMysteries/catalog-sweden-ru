@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Стокгольм 1905 года — Доктор Глас | Яльмар Сёдерберг</title>
+    <meta
+      name="description"
+      content="Топография романа Яльмара Сёдерберга «Доктор Глас»: карта-схема центра Стокгольма, Норрстрём, Кунгстрэдгорден, церковь Святого Якоба, Бернс и Страндвэген."
+    />
+    <meta property="og:title" content="Стокгольм 1905 года — Доктор Глас" />
+    <meta property="og:description" content="Литературная карта и маршруты прогулок доктора Гласа." />
+    <meta property="og:type" content="article" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('dg_reader_prefs_v1') || '{}');
+          if (p.theme) document.documentElement.dataset.theme = p.theme;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="src/styles.css" />
+    <style>
+      .map-pin {
+        cursor: pointer;
+        transition: opacity 150ms ease;
+      }
+      .map-pin circle.dot {
+        fill: var(--accent);
+        stroke: var(--bg-elevated);
+        stroke-width: 2;
+      }
+      .map-pin.active circle.ring {
+        stroke: var(--accent);
+        opacity: 0.45;
+      }
+      .map-pin circle.ring {
+        fill: transparent;
+        stroke: transparent;
+        stroke-width: 2;
+        opacity: 0;
+        transition: opacity 160ms ease;
+      }
+      .map-pin text {
+        font-family: var(--font-sans);
+        font-size: 11px;
+        fill: var(--ink);
+        font-weight: 500;
+      }
+      .place-card {
+        padding: 20px 22px;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        cursor: pointer;
+        transition: border-color 160ms ease, background-color 160ms ease;
+      }
+      .place-card:hover {
+        border-color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="index.html" class="site-wordmark">Доктор Глас</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="june.html" class="site-nav-link">Дневник</a>
+          <a href="characters.html" class="site-nav-link">Герои</a>
+          <a href="places.html" class="site-nav-link" aria-current="page">Стокгольм</a>
+          <a href="author.html" class="site-nav-link">Автор</a>
+          <a href="notes.html" class="site-nav-link">Заметки</a>
+        </nav>
+        <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+          <button type="button" data-open-settings class="header-action header-action-ghost">Оформление</button>
+          <button type="button" class="mobile-menu-btn" data-toggle-menu aria-label="Открыть меню" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-container" style="padding-top:52px;padding-bottom:64px;">
+      <div style="max-width:760px;margin-bottom:40px;">
+        <p class="font-sans-ui" style="font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:0 0 12px;">
+          Топография романа
+        </p>
+        <h1 class="font-display" style="font-size:clamp(2.4rem,4.5vw,3.6rem);font-weight:500;line-height:1.06;margin:0 0 16px;">
+          Стокгольм 1905 года
+        </h1>
+        <p class="font-serif-body" style="font-size:1.05rem;line-height:1.7;color:var(--ink-secondary);margin:0;">
+          Почти каждая страница дневника укоренена в реальной географии северной столицы. Нажмите на точку на схеме или выберите место ниже, чтобы увидеть его роль в сюжете.
+        </p>
+      </div>
+
+      <!-- Custom Minimal Archival SVG Map of Central Stockholm -->
+      <figure style="margin:0 0 48px;">
+        <div style="border:1px solid var(--border);border-radius:4px;background:var(--bg-surface);overflow:hidden;padding:16px;">
+          <svg viewBox="0 0 880 380" width="100%" role="img" aria-label="Схема ключевых мест Стокгольма из дневника доктора Гласа">
+            <!-- Water channels (Norrström & Nybroviken & Riddarfjärden) -->
+            <path d="M 0 210 Q 150 205 260 225 Q 370 245 480 215 Q 600 185 710 198 Q 800 208 880 180 L 880 320 Q 750 300 620 295 Q 480 290 360 320 Q 220 350 0 330 Z" fill="var(--accent-soft)" />
+            <path d="M 555 200 Q 565 135 585 90 L 635 90 Q 615 145 620 195 Z" fill="var(--accent-soft)" />
+            <!-- Old Town (Gamla Stan / Stadsholmen) -->
+            <path d="M 330 250 Q 370 232 455 238 Q 505 245 510 278 Q 480 308 395 305 Q 335 298 330 250 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" />
+            <!-- Subtle street hairlines on Norrmalm & Kungsholmen -->
+            <g stroke="var(--border)" stroke-width="1">
+              <line x1="80" y1="150" x2="290" y2="150" />
+              <line x1="290" y1="80" x2="290" y2="215" />
+              <line x1="390" y1="100" x2="540" y2="100" />
+              <line x1="450" y1="60" x2="450" y2="215" />
+              <line x1="635" y1="130" x2="840" y2="105" />
+            </g>
+            <!-- Water labels -->
+            <text x="110" y="285" font-family="var(--font-display)" font-style="italic" font-size="14" fill="var(--ink-muted)">Озеро Меларен</text>
+            <text x="410" y="275" font-family="var(--font-sans)" font-size="10" fill="var(--ink-muted)" text-anchor="middle">Старый город</text>
+            <text x="690" y="255" font-family="var(--font-display)" font-style="italic" font-size="14" fill="var(--ink-muted)">Стрёммен</text>
+
+            <!-- Interactive landmarks -->
+            <g class="map-pin active" data-place-pin="hantverkargatan" transform="translate(150, 165)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="0" y="-16" text-anchor="middle">Хэнтверкаргатан</text>
+            </g>
+
+            <g class="map-pin" data-place-pin="norrstrom" transform="translate(415, 224)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="-12" y="-16" text-anchor="end">Норрстрём</text>
+            </g>
+
+            <g class="map-pin" data-place-pin="jakobs" transform="translate(470, 152)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="12" y="-12" text-anchor="start">Церковь Св. Якоба</text>
+            </g>
+
+            <g class="map-pin" data-place-pin="kungstradgarden" transform="translate(500, 182)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="14" y="5" text-anchor="start">Кунгстрэдгорден</text>
+            </g>
+
+            <g class="map-pin" data-place-pin="berns" transform="translate(555, 118)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="0" y="-15" text-anchor="middle">Сад Бернс</text>
+            </g>
+
+            <g class="map-pin" data-place-pin="strandvagen" transform="translate(745, 145)">
+              <circle class="ring" r="14" />
+              <circle class="dot" r="5" />
+              <text x="0" y="-16" text-anchor="middle">Страндвэген</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption class="figure-caption">
+          Условная схема центрального Стокгольма начала XX века с основными точками маршрутов дневника.
+        </figcaption>
+      </figure>
+
+      <!-- Place Descriptions Grid -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;">
+        <div class="place-card" data-place-card="hantverkargatan" style="border-color:var(--accent);background-color:var(--accent-soft);">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Кунгсхольмен · Июнь, Октябрь</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Хэнтверкаргатан</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Тихая улица на острове Кунгсхольмен, где в первом этаже старого дома расположен кабинет и жильё доктора Гласа. Сюда приходят его пациенты и здесь же ложится первый октябрьский снег.
+          </p>
+        </div>
+
+        <div class="place-card" data-place-card="norrstrom">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Центр города · Июнь, Сентябрь</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Норрстрём и каменные мосты</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Стремительная протока между Мелареном и Балтикой. Поздней ночью Глас подолгу стоит у парапета, вглядываясь в дрожащее отражение фонарей и размышляя о собственных сомнениях.
+          </p>
+        </div>
+
+        <div class="place-card" data-place-card="kungstradgarden">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Норрмальм · Июнь, Сентябрь</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Кунгстрэдгорден</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Королевский сад с вековыми липами, кафе и летней музыкой. Здесь встречаются Маркель, Биригер и доктор, обсуждая городские новости и природу человеческого счастья.
+          </p>
+        </div>
+
+        <div class="place-card" data-place-card="jakobs">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Норрмальм · Сентябрь</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Церковь Святого Якоба</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Кирпичный багряный собор XVII века, где служил пастор Грегориус и где 4 сентября собирается весь приход на его торжественные похороны.
+          </p>
+        </div>
+
+        <div class="place-card" data-place-card="berns">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Парк Берцелии · Август</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Сад Бернс</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Блестящий музыкальный ресторан эпохи, контрастирующий с холодным одиночеством врача. Именно здесь звучит замечание Маркеля о том, что счастье любит тех, кто умеет забывать.
+          </p>
+        </div>
+
+        <div class="place-card" data-place-card="strandvagen">
+          <div class="font-sans-ui" style="font-size:0.72rem;color:var(--ink-muted);margin-bottom:6px;">Эстермальм · Июль</div>
+          <h2 class="font-display" style="font-size:1.55rem;font-weight:500;margin:0 0 8px;">Страндвэген</h2>
+          <p class="font-serif-body" style="font-size:0.92rem;line-height:1.65;color:var(--ink-secondary);margin:0;">
+            Вечерний приморский бульвар с рядами лип и видом на залив. Во время июльской прогулки Глас замечает здесь Хельгу рядом с Класом Рекке.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="footer-grid">
+          <div>
+            <div class="font-display" style="font-size:1.5rem;color:var(--ink);font-weight:500;margin-bottom:10px;">
+              Доктор Глас
+            </div>
+            <p style="margin:0;line-height:1.65;max-width:46ch;">
+              Издание из библиотеки
+              <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer" class="footer-archive-link">Untold Archive</a>
+              — каталог нерассказанных историй: тайны, расследования, космос, кино.
+            </p>
+            <p style="margin:8px 0 0;">
+              <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer" class="footer-archive-link">UntoldArchive.com/ru</a>
+            </p>
+          </div>
+          <div>
+            <div style="font-weight:600;color:var(--ink);margin-bottom:10px;">Части дневника</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <a href="june.html" class="footer-link">I. Июнь</a>
+              <a href="july.html" class="footer-link">II. Июль</a>
+              <a href="august.html" class="footer-link">III. Август</a>
+              <a href="september.html" class="footer-link">IV. Сентябрь</a>
+              <a href="october.html" class="footer-link">V. Октябрь</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-weight:600;color:var(--ink);margin-bottom:10px;">Разделы</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <a href="characters.html" class="footer-link">Действующие лица</a>
+              <a href="places.html" class="footer-link">Стокгольм 1905 года</a>
+              <a href="author.html" class="footer-link">Яльмар Сёдерберг</a>
+              <a href="notes.html" class="footer-link">Цитаты и закладки</a>
+              <a href="about.html" class="footer-link">О книге и издании</a>
+            </div>
+          </div>
+        </div>
+        <div style="padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.78rem;color:var(--ink-muted);">
+          <span>Яльмар Сёдерберг · «Доктор Глас» (1905)</span>
+          <span>Untold Archive — каталог нерассказанных историй</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/reader.js"></script>
+  </body>
+</html>
