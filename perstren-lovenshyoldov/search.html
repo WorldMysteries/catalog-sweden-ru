@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Поиск по книге — Перстень Лёвеншёльдов</title>
+    <meta name="description" content="Быстрый поиск по главам, отрывкам и действующим лицам романа Сельмы Лагерлёф «Перстень Лёвеншёльдов»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('lowenskold_prefs_v1') || '{}');
+        if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="./css/book.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к поиску</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="./index.html">Перстень Лёвеншёльдов</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link" href="./toc.html">Оглавление</a>
+          <a class="nav-link" href="./characters.html">Герои</a>
+          <a class="nav-link" href="./ring-chronicle.html">Хроника</a>
+          <a class="nav-link" href="./search.html" aria-current="page">Поиск</a>
+          <a class="nav-link" href="./bookmarks.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-primary" href="./chapter-1.html">Читать</a>
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильное меню">
+      <a href="./chapter-1.html"><span>Начать чтение</span><span>→</span></a>
+      <a href="./toc.html"><span>Оглавление</span><span>7 глав</span></a>
+      <a href="./characters.html"><span>Действующие лица</span></a>
+      <a href="./ring-chronicle.html"><span>Хроника перстня</span></a>
+      <a href="./search.html"><span>Поиск по книге</span></a>
+      <a href="./bookmarks.html"><span>Мои закладки</span></a>
+      <a href="./about.html"><span>О книге и авторе</span></a>
+    </nav>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <div class="kicker">
+            <a href="./index.html">Главная</a>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span>Указатель и поиск</span>
+          </div>
+          <h1 class="page-title">Поиск по книге</h1>
+          <form class="search-box" id="searchForm" role="search">
+            <input type="search" class="search-input" id="searchInput" name="q" placeholder="Например: Хедебю, Бард, кости, шапка, Марит…" autocomplete="off" aria-label="Поиск по тексту романа" />
+            <button type="submit" class="btn btn-primary">Найти</button>
+          </form>
+          <p class="lead-copy" id="searchSummary" style="margin-top: 16px; font-size: 0.92rem;"></p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 16px;">
+        <div class="container" id="searchResults"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Перстень Лёвеншёльдов</p>
+            <p class="footer-attribution">
+              Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+              <br />
+              <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Чтение</h2>
+            <ul class="footer-links">
+              <li><a href="./chapter-1.html">Глава I. Завещание генерала</a></li>
+              <li><a href="./toc.html">Полное оглавление</a></li>
+              <li><a href="./bookmarks.html">Мои закладки</a></li>
+              <li><a href="./search.html">Поиск по книге</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Справочник</h2>
+            <ul class="footer-links">
+              <li><a href="./characters.html">Действующие лица</a></li>
+              <li><a href="./ring-chronicle.html">Хроника перстня</a></li>
+              <li><a href="./about.html">О книге и авторе</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Сельма Лагерлёф · «Перстень Лёвеншёльдов» (1925) · Литературное издание</span>
+          <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru →</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/search-data.js"></script>
+    <script src="./js/reader.js"></script>
+  </body>
+</html>
