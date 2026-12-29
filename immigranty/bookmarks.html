@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мои закладки и заметки — «Иммигранты»</title>
+  <meta name="description" content="Сохранённые главы, личные заметки и прогресс чтения архивного издания «Иммигранты»." />
+  <meta property="og:title" content="Мои закладки и заметки — «Иммигранты»" />
+  <meta property="og:description" content="Сохранённые главы, личные заметки и прогресс чтения архивного издания «Иммигранты»." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>(function(){try{var t=localStorage.getItem("ua_emigrants_theme")||"light";var s=parseInt(localStorage.getItem("ua_emigrants_font_size")||"19",10);var f=localStorage.getItem("ua_emigrants_font_family")||"serif";var m=localStorage.getItem("ua_emigrants_measure")||"normal";if(isNaN(s)||s<15||s>25)s=19;var r=document.documentElement;r.setAttribute("data-theme",t);r.setAttribute("data-font",f);r.setAttribute("data-measure",m);r.style.setProperty("--reader-size",s+"px");}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="reading-progress-fill"></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">Иммигранты</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="contents.html">Оглавление</a>
+        <a class="nav-link" href="characters.html">Герои</a>
+        <a class="nav-link" href="voyage.html">Маршрут</a>
+        <a class="nav-link" href="themes.html">Темы</a>
+        <a class="nav-link" href="author.html">Об авторе</a>
+    </nav>
+    <div class="header-action">
+      <a class="btn btn-primary" href="contents.html">Оглавление</a>
+    </div>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <line x1="3" y1="7" x2="21" y2="7"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="17" x2="21" y2="17"></line>
+      </svg>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-links">
+      <a href="contents.html">Оглавление</a>
+      <a href="characters.html">Герои</a>
+      <a href="voyage.html">Маршрут</a>
+      <a href="themes.html">Темы</a>
+      <a href="author.html">Об авторе</a>
+      <a href="glossary.html">Словарь эпохи</a>
+      <a href="bookmarks.html">Закладки и заметки</a>
+    </div>
+  </div>
+</header>
+<div class="reader-toolbar-wrap">
+  <div class="container reader-toolbar" role="region" aria-label="Настройки чтения">
+    <div class="toolbar-group">
+      <span class="toolbar-label">Фон</span>
+      <div class="segmented" role="group" aria-label="Тема оформления">
+        <button type="button" class="seg-btn is-active" data-set-theme="light" aria-pressed="true">Бумага</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="dark" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Размер шрифта">
+        <button type="button" class="seg-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-readout" id="font-size-readout">19 пт</span>
+        <button type="button" class="seg-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Гарнитура">
+        <button type="button" class="seg-btn is-active" data-set-font="serif" aria-pressed="true">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Ширина строки">
+        <button type="button" class="seg-btn is-active" data-set-measure="normal" aria-pressed="true">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="wide" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+    
+  </div>
+</div>
+<main class="chapter-shell">
+  <div class="container">
+    <header class="page-hero">
+      <div class="kicker"><span>Читательский кабинет</span><span class="sep" aria-hidden="true">·</span><span>Хранится на вашем устройстве</span></div>
+      <h1 class="page-title" style="margin:10px 0 12px;">Закладки и заметки</h1>
+      <p class="serif-lead" style="max-width:65ch;">Все сохранённые главы, отметки о прочтении и личные заметки остаются только в вашем браузере.</p>
+    </header>
+
+    <div class="progress-summary" style="margin-top:28px;">
+      <span id="bookmarks-summary" class="tabular" style="font-size:14px;font-weight:500;">Прочитано: 0 из 12 · Закладок: 0</span>
+      <button type="button" class="btn btn-secondary" id="clear-progress-btn">Очистить всё</button>
+    </div>
+
+    <section style="margin-top:36px;">
+      <h2 class="section-title" style="margin-bottom:18px;">Сохранённые главы</h2>
+      <div id="bookmarks-list"></div>
+    </section>
+
+    <section style="margin-top:52px;">
+      <h2 class="section-title" style="margin-bottom:18px;">Личные заметки к главам</h2>
+      <div id="notes-list"></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Иммигранты</p>
+        <p class="footer-text">Литературное издание и архивный путеводитель по первому роману тетралогии Вильхельма Муберга «Utvandrarna» (1949). Материал подготовлен в формате пересказа, исторического комментария и разбора глав без воспроизведения охраняемого авторским правом текста оригинала.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Разделы</p>
+        <ul class="footer-links">
+          <li><a href="contents.html">Полное оглавление</a></li>
+          <li><a href="characters.html">Действующие лица</a></li>
+          <li><a href="voyage.html">Карта и хроника пути</a></li>
+          <li><a href="bookmarks.html">Мои закладки и заметки</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Справочник</p>
+        <ul class="footer-links">
+          <li><a href="themes.html">Темы и символы</a></li>
+          <li><a href="author.html">Вильхельм Муберг</a></li>
+          <li><a href="glossary.html">Словарь понятий и эпохи</a></li>
+          <li><a href="ch-01.html">Начать чтение с первой главы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="archive-credit" style="margin:0;">Издание из библиотеки <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">Untold Archive</a> — каталог нерассказанных историй: тайны, расследования, космос, кино. Официальный архив: <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+      <p style="margin:0;">© Архивный выпуск «Иммигранты»</p>
+    </div>
+  </div>
+</footer>
+<script src="js/catalog.js"></script>
+<script src="js/reader.js"></script>
+</body>
+</html>

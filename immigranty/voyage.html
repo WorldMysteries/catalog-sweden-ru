@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Карта и хроника пути 1850 года — «Иммигранты»</title>
+  <meta name="description" content="Интерактивная схема трансатлантического маршрута от прихода Людер в Швеции до озера Чисаго в Миннесоте." />
+  <meta property="og:title" content="Карта и хроника пути 1850 года — «Иммигранты»" />
+  <meta property="og:description" content="Интерактивная схема трансатлантического маршрута от прихода Людер в Швеции до озера Чисаго в Миннесоте." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>(function(){try{var t=localStorage.getItem("ua_emigrants_theme")||"light";var s=parseInt(localStorage.getItem("ua_emigrants_font_size")||"19",10);var f=localStorage.getItem("ua_emigrants_font_family")||"serif";var m=localStorage.getItem("ua_emigrants_measure")||"normal";if(isNaN(s)||s<15||s>25)s=19;var r=document.documentElement;r.setAttribute("data-theme",t);r.setAttribute("data-font",f);r.setAttribute("data-measure",m);r.style.setProperty("--reader-size",s+"px");}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="reading-progress-fill"></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">Иммигранты</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="contents.html">Оглавление</a>
+        <a class="nav-link" href="characters.html">Герои</a>
+        <a class="nav-link" href="voyage.html" aria-current="page">Маршрут</a>
+        <a class="nav-link" href="themes.html">Темы</a>
+        <a class="nav-link" href="author.html">Об авторе</a>
+    </nav>
+    <div class="header-action">
+      <a class="btn btn-primary" href="ch-07.html">На борт</a>
+    </div>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <line x1="3" y1="7" x2="21" y2="7"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="17" x2="21" y2="17"></line>
+      </svg>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-links">
+      <a href="contents.html">Оглавление</a>
+      <a href="characters.html">Герои</a>
+      <a href="voyage.html">Маршрут</a>
+      <a href="themes.html">Темы</a>
+      <a href="author.html">Об авторе</a>
+      <a href="glossary.html">Словарь эпохи</a>
+      <a href="bookmarks.html">Закладки и заметки</a>
+    </div>
+  </div>
+</header>
+<div class="reader-toolbar-wrap">
+  <div class="container reader-toolbar" role="region" aria-label="Настройки чтения">
+    <div class="toolbar-group">
+      <span class="toolbar-label">Фон</span>
+      <div class="segmented" role="group" aria-label="Тема оформления">
+        <button type="button" class="seg-btn is-active" data-set-theme="light" aria-pressed="true">Бумага</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="dark" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Размер шрифта">
+        <button type="button" class="seg-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-readout" id="font-size-readout">19 пт</span>
+        <button type="button" class="seg-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Гарнитура">
+        <button type="button" class="seg-btn is-active" data-set-font="serif" aria-pressed="true">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Ширина строки">
+        <button type="button" class="seg-btn is-active" data-set-measure="normal" aria-pressed="true">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="wide" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+    
+  </div>
+</div>
+<main class="chapter-shell">
+  <div class="container">
+    <header class="page-hero">
+      <div class="kicker"><span>Хроника переселения</span><span class="sep" aria-hidden="true">·</span><span>≈ 8 800 км</span></div>
+      <h1 class="page-title" style="margin:10px 0 12px;">Маршрут 1850 года</h1>
+      <p class="serif-lead" style="max-width:65ch;">Нажимайте на отмеченные точки карты, чтобы узнать даты, расстояния и описание каждого этапа дороги из Смоланда в Миннесоту.</p>
+    </header>
+
+    <section class="voyage-layout" style="margin-top:32px;">
+      <div class="map-frame">
+        <svg class="map-svg" viewBox="0 0 650 320" role="img" aria-label="Схема пути из Швеции в Миннесоту через Атлантический океан">
+          <rect x="0" y="0" width="650" height="320" rx="2" fill="var(--map-water)" />
+          <!-- Simplified atmospheric continents (North America & Europe) -->
+          <path d="M 18 70 L 145 68 L 195 110 L 210 155 L 222 185 L 218 228 L 204 252 L 192 292 L 140 298 L 65 296 L 18 265 Z" fill="var(--map-land)" stroke="var(--map-land-stroke)" stroke-width="1.2" />
+          <path d="M 468 188 L 486 164 L 512 130 L 538 82 L 580 55 L 628 65 L 638 195 L 615 248 L 542 256 L 492 240 L 474 218 Z" fill="var(--map-land)" stroke="var(--map-land-stroke)" stroke-width="1.2" />
+          <!-- Graticule lines -->
+          <line x1="0" y1="160" x2="650" y2="160" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 4" />
+          <line x1="0" y1="240" x2="650" y2="240" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 4" />
+          <line x1="330" y1="0" x2="330" y2="320" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 4" />
+          <!-- Route path -->
+          <path class="map-route-line" d="M 560 120 L 545 162 Q 510 185 472 196 Q 402 215 332 222 Q 268 232 205 245 Q 178 222 158 192 Q 124 170 92 152" />
+          <g class="map-stop" data-stop-id="ljuder" tabindex="0" role="button" aria-label="Точка маршрута: Людер">
+      <circle cx="560" cy="120" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="560" cy="120" r="5.5" />
+      <text x="570" y="124">Людер</text>
+    </g>
+          <g class="map-stop" data-stop-id="karlshamn" tabindex="0" role="button" aria-label="Точка маршрута: Карлсхамн">
+      <circle cx="545" cy="162" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="545" cy="162" r="5.5" />
+      <text x="555" y="168">Карлсхамн</text>
+    </g>
+          <g class="map-stop" data-stop-id="north-sea" tabindex="0" role="button" aria-label="Точка маршрута: Ла-Манш">
+      <circle cx="472" cy="196" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="472" cy="196" r="5.5" />
+      <text x="456" y="216">Ла-Манш</text>
+    </g>
+          <g class="map-stop" data-stop-id="atlantic" tabindex="0" role="button" aria-label="Точка маршрута: Атлантика">
+      <circle cx="332" cy="222" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="332" cy="222" r="5.5" />
+      <text x="304" y="244">Атлантика</text>
+    </g>
+          <g class="map-stop" data-stop-id="new-york" tabindex="0" role="button" aria-label="Точка маршрута: Нью-Йорк">
+      <circle cx="205" cy="245" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="205" cy="245" r="5.5" />
+      <text x="179" y="267">Нью-Йорк</text>
+    </g>
+          <g class="map-stop" data-stop-id="buffalo" tabindex="0" role="button" aria-label="Точка маршрута: Баффало">
+      <circle cx="158" cy="192" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="158" cy="192" r="5.5" />
+      <text x="140" y="180">Баффало</text>
+    </g>
+          <g class="map-stop" data-stop-id="chisago" tabindex="0" role="button" aria-label="Точка маршрута: оз. Чисаго">
+      <circle cx="92" cy="152" r="14" fill="transparent" />
+      <circle class="stop-dot" cx="92" cy="152" r="5.5" />
+      <text x="62" y="140">оз. Чисаго</text>
+    </g>
+          <text x="275" y="295" fill="var(--ink-muted)" font-size="11" font-family="var(--ui-font)">Северная Атлантика</text>
+          <text x="48" y="96" fill="var(--ink-muted)" font-size="11" font-family="var(--ui-font)">Северная Америка</text>
+          <text x="546" y="42" fill="var(--ink-muted)" font-size="11" font-family="var(--ui-font)">Швеция</text>
+        </svg>
+      </div>
+
+      <div class="map-detail" id="map-detail" aria-live="polite">
+        <div class="kicker"><span>Апрель 1850</span></div>
+        <h2>Выберите точку маршрута</h2>
+        <p>Нажмите на любой узел схемы слева, чтобы прочитать краткую справку об этом отрезке путешествия.</p>
+      </div>
+    </section>
+
+    <section class="timeline-list" aria-label="Хронология перехода">
+      <div class="timeline-row">
+      <div class="timeline-date">Апрель 1850</div>
+      <div class="timeline-body">
+        <h3>Отъезд из прихода Людер</h3>
+        <p>Обоз с сундуками и провизией преодолевает около 95 км до южного порта Карлсхамн.</p>
+      </div>
+      <a class="section-link" href="ch-06.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">14 апреля 1850</div>
+      <div class="timeline-body">
+        <h3>Выход брига «Шарлотта»</h3>
+        <p>После досмотра и прощания с родным берегом парусник берёт курс на Балтику и Каттегат.</p>
+      </div>
+      <a class="section-link" href="ch-07.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">Конец апреля — май</div>
+      <div class="timeline-body">
+        <h3>Северное море и Атлантика</h3>
+        <p>Первые штормы, морская болезнь, суровая норма воды и теснота общего трюма.</p>
+      </div>
+      <a class="section-link" href="ch-08.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">Май — июнь 1850</div>
+      <div class="timeline-body">
+        <h3>Испытания посреди океана</h3>
+        <p>Вспышка цинги, гибель Инги-Лены, похороны в море и стойкость Ульрики.</p>
+      </div>
+      <a class="section-link" href="ch-09.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">23 июня 1850</div>
+      <div class="timeline-body">
+        <h3>Прибытие в Нью-Йорк</h3>
+        <p>После 70 суток плавания корабль бросает якорь в гавани Нового Света.</p>
+      </div>
+      <a class="section-link" href="ch-10.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">Июль 1850</div>
+      <div class="timeline-body">
+        <h3>Путь на запад</h3>
+        <p>Гудзон, канал Эри, пароходы по Великим озёрам и подъём по Миссисипи.</p>
+      </div>
+      <a class="section-link" href="ch-12.html">К главе →</a>
+    </div>
+      <div class="timeline-row">
+      <div class="timeline-date">Конец июля 1850</div>
+      <div class="timeline-body">
+        <h3>Берег озера Чисаго</h3>
+        <p>Выбор земли близ Тейлорс-Фоллс и символическая зарубка на стволе дуба.</p>
+      </div>
+      <a class="section-link" href="ch-12.html">К главе →</a>
+    </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Иммигранты</p>
+        <p class="footer-text">Литературное издание и архивный путеводитель по первому роману тетралогии Вильхельма Муберга «Utvandrarna» (1949). Материал подготовлен в формате пересказа, исторического комментария и разбора глав без воспроизведения охраняемого авторским правом текста оригинала.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Разделы</p>
+        <ul class="footer-links">
+          <li><a href="contents.html">Полное оглавление</a></li>
+          <li><a href="characters.html">Действующие лица</a></li>
+          <li><a href="voyage.html">Карта и хроника пути</a></li>
+          <li><a href="bookmarks.html">Мои закладки и заметки</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Справочник</p>
+        <ul class="footer-links">
+          <li><a href="themes.html">Темы и символы</a></li>
+          <li><a href="author.html">Вильхельм Муберг</a></li>
+          <li><a href="glossary.html">Словарь понятий и эпохи</a></li>
+          <li><a href="ch-01.html">Начать чтение с первой главы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="archive-credit" style="margin:0;">Издание из библиотеки <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">Untold Archive</a> — каталог нерассказанных историй: тайны, расследования, космос, кино. Официальный архив: <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+      <p style="margin:0;">© Архивный выпуск «Иммигранты»</p>
+    </div>
+  </div>
+</footer>
+<script src="js/catalog.js"></script>
+<script src="js/reader.js"></script>
+</body>
+</html>
