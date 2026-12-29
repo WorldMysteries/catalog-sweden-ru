@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цитаты — Палач · Пер Лагерквист | Untold Archive</title>
+<meta name="description" content="Ключевые слова и реплики «Палача» Пера Лагерквиста с оговорками о различиях переводов.">
+<style>:root{
+  --fs:19px;
+  --bg:#12100c;
+  --bg2:#17140f;
+  --card:#1c1812;
+  --ink:#e9e1d2;
+  --muted:#a29883;
+  --accent:#b04a32;
+  --gold:#c9a227;
+  --line:#2a241a;
+  --shadow:rgba(0,0,0,.5);
+}
+html[data-theme="light"]{
+  --bg:#f3ecdd;
+  --bg2:#efe6d2;
+  --card:#fbf5e7;
+  --ink:#292319;
+  --muted:#6f6656;
+  --accent:#8f3a28;
+  --gold:#96741c;
+  --line:#ddd2ba;
+  --shadow:rgba(80,60,30,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Georgia,"Times New Roman","PT Serif",serif;
+  font-size:var(--fs);
+  line-height:1.85;
+  transition:background .3s ease,color .3s ease;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+
+#progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  z-index:50;
+}
+
+/* ---- header ---- */
+.sitehead{
+  position:sticky;top:0;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  flex-wrap:wrap;
+  padding:.7rem 1.4rem;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.brand{font-size:.95rem;letter-spacing:.14em;white-space:nowrap}
+.brand a{color:var(--ink);letter-spacing:.22em;font-weight:600}
+.brand .author{color:var(--muted);font-style:italic;letter-spacing:.04em}
+.mainnav{display:flex;flex-wrap:wrap;gap:.15rem .9rem;justify-content:center}
+.mainnav a{
+  font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);padding:.15rem .1rem;border-bottom:1px solid transparent;
+}
+.mainnav a:hover{color:var(--ink);text-decoration:none}
+.mainnav a.active{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* ---- masthead ---- */
+.masthead{text-align:center;padding:3.6rem 1.4rem 2.2rem}
+.masthead h1{
+  margin:.6rem 0 .4rem;
+  font-size:clamp(2.1rem,6vw,3.3rem);
+  font-weight:600;letter-spacing:.03em;line-height:1.15;
+}
+.kicker{
+  font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--gold);margin:0;
+}
+.subtitle{color:var(--muted);font-style:italic;margin:.2rem 0 0}
+.rule{
+  width:64px;height:2px;margin:1.6rem auto 0;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  border:none;
+}
+
+/* ---- content ---- */
+.content{max-width:44rem;width:100%;margin:0 auto;padding:.6rem 1.4rem 3.4rem;flex:1}
+.content p{margin:1.25em 0}
+.content h2{
+  font-size:1.4rem;font-weight:600;line-height:1.3;
+  margin:2.4em 0 .7em;
+  padding-top:1.4em;
+  border-top:1px solid var(--line);
+}
+.content h2:first-of-type{margin-top:1.8em}
+.content h3{font-size:1.1rem;margin:2em 0 .5em}
+.lede::first-letter{
+  float:left;font-size:3.2em;line-height:.82;
+  padding:.06em .12em 0 0;color:var(--accent);font-weight:600;
+}
+strong{color:var(--ink)}
+em{color:var(--ink)}
+small{color:var(--muted)}
+
+.note{
+  margin:1.8em 0;padding:1rem 1.2rem;
+  background:var(--card);border-left:3px solid var(--gold);
+  border-radius:0 8px 8px 0;
+  font-size:.92em;color:var(--muted);
+}
+.note strong{color:var(--ink)}
+
+.pullquote{
+  margin:2.4em 0;padding:.4rem 1.6rem;
+  text-align:center;font-style:italic;font-size:1.18em;line-height:1.6;
+  color:var(--gold);
+}
+.pullquote cite{display:block;margin-top:.6em;font-size:.8rem;color:var(--muted);font-style:normal;letter-spacing:.1em;text-transform:uppercase}
+
+.cardgrid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:1rem;margin:2.2rem 0;list-style:none;padding:0;
+}
+.cardgrid a{
+  display:block;height:100%;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:1.2rem 1.3rem;color:var(--ink);
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.cardgrid a:hover{
+  text-decoration:none;transform:translateY(-3px);
+  border-color:var(--gold);box-shadow:0 10px 26px var(--shadow);
+}
+.cardgrid .num{font-size:.72rem;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.cardgrid h3{margin:.45rem 0 .3rem;font-size:1.05rem;color:var(--ink)}
+.cardgrid p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.6}
+
+.dossier{list-style:none;margin:1.6rem 0;padding:0}
+.dossier li{
+  display:flex;gap:1rem;padding:.65rem 0;border-bottom:1px dashed var(--line);
+  font-size:.95rem;
+}
+.dossier .k{min-width:9.5rem;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;padding-top:.25rem}
+.dossier .v{color:var(--ink)}
+
+.timeline{list-style:none;margin:2rem 0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.4rem 1.8rem;
+  border-left:1px solid var(--line);margin-left:.4rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:-5px;top:.45rem;
+  width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--bg);
+}
+.timeline .when{color:var(--gold);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.timeline p{margin:.25rem 0 0;font-size:.95em}
+
+.pager{
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line);
+}
+.pager a{color:var(--muted);font-size:.9rem}
+.pager a:hover{color:var(--gold)}
+.pager .dir{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pager .next{text-align:right;margin-left:auto}
+
+/* ---- footer ---- */
+.sitefoot{
+  border-top:1px solid var(--line);
+  padding:2.4rem 1.4rem 2.8rem;text-align:center;
+  color:var(--muted);font-size:.88rem;line-height:1.7;
+}
+.sitefoot .ua{letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-size:.8rem}
+.sitefoot a{color:var(--gold)}
+.sitefoot .dot{margin:0 .5em;opacity:.5}
+
+/* ---- controls ---- */
+.controls{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:45;
+  display:flex;gap:.2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .45rem;box-shadow:0 8px 24px var(--shadow);
+}
+.controls button{
+  all:unset;cursor:pointer;
+  min-width:2rem;height:2rem;line-height:2rem;text-align:center;
+  font-family:inherit;font-size:.9rem;color:var(--muted);
+  border-radius:999px;transition:color .15s ease,background .15s ease;
+}
+.controls button:hover{color:var(--ink);background:var(--bg2)}
+
+@media (max-width:640px){
+  .sitehead{justify-content:center}
+  .masthead{padding:2.6rem 1.1rem 1.6rem}
+  .dossier .k{min-width:7.5rem}
+  .controls{right:.7rem;bottom:.7rem}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="sitehead">
+  <div class="brand"><a href="index.html">ПАЛАЧ</a> <span class="author">· Пер Лагерквист</span></div>
+  <nav class="mainnav" aria-label="Разделы"><a href="index.html">Главная</a><a href="author.html">Автор</a><a href="history.html">История</a><a href="plot.html">Сюжет</a><a href="characters.html">Персонажи</a><a href="themes.html">Темы</a><a href="symbols.html">Символы</a><a href="quotes.html">Цитаты</a><a href="stage.html">Сцена</a><a href="guide.html">Читателю</a></nav>
+</header>
+<section class="masthead">
+  <p class="kicker">Раздел VII · Досье слов</p>
+  <h1>Цитаты</h1>
+  <p class="subtitle">формулы, по которым узнают притчу</p>
+</section>
+<main class="content">
+<p class="lede">«Палач» написан в лапидарной манере: короткие фразы-формулы, почти афоризмы. Проблема цитирования в том, что русские переводы различаются в деталях, а сверхточных общепринятых формулировок для ряда реплик нет. Ниже — ключевые слова текста в передаче, максимально близкой к распространённым переводам; там, где это не буквальная цитата, мы это оговариваем.</p>
+
+<div class="pullquote">«Я вечный палач. Я не умираю — я прихожу снова и снова.»<cite>главная формула героя, по мотивам финала</cite></div>
+<p>Это центр реплик Палача: его вечность — не проклятие и не гордость, а просто факт его профессии. Пока в мире есть смертные приговоры и публика, у него есть работа.</p>
+
+<div class="pullquote">«Где он теперь?» — «Он здесь. Среди нас.»<cite>финальный вопрос и ответ, в сжатой передаче</cite></div>
+<p>Финал книги построен на этом обмене репликами. Палач исчезает — и тут же обнаруживается повсюду. Лагерквист оставляет читателю не надежду и не отчаяние, а полную ответственность за поиски.</p>
+
+<div class="pullquote">«Моё ремесло — древнее всех ремёсел, и оно переживёт все ремёсла.»<cite>самоопределение Палача, по мотивам его монолога</cite></div>
+<p>Палач говорит о своей профессии как о старинном искусстве, старше королей и церквей. В этой претензии на древность — его сила: он опирается не на идеологию, которая может устареть, а на постоянную потребность людей в казни как зрелище.</p>
+
+<div class="pullquote">«Разве это не прекрасно?»<cite>рефрен публики</cite></div>
+<p>Восторг зала — не реплика одного человека, а общий тон современности части. Прекрасным объявляется то, о чём ещё вчера никто не осмеливался говорить вслух. Рефрен «как это прекрасно» — знак того, что эстетизация насилия победила совесть.</p>
+
+<div class="pullquote">«Перед этим лицом я не могу работать.»<cite>палач и лик Христа, сжатая передача</cite></div>
+<p>Реплика средневекового пласта: единственный сбой в невозмутимости Палача. Перед лицом распятого его спокойное ремесло перестаёт быть спокойным. В современном мире этой реплики уже не звучит — потому что нет и лица.</p>
+
+<div class="note"><strong>Об оговорках.</strong> Мы сознательно помечаем формулы как передачи, а не канонические цитаты: точный текст следует сверять с изданием, по которому вы читаете. Разные переводы дают разные оттенки — но узнаваемость каждой из этих формул не зависит от перевода, и это лучшее доказательство притчевой точности Лагерквиста.</div>
+
+<nav class="pager"><a class="prev" href="symbols.html"><span class="dir">← Предыдущий</span>Символы</a><a class="home" href="index.html"><span class="dir">Содержание</span>Все разделы</a><a class="next" href="stage.html"><span class="dir">Следующий →</span>Сцена и экран</a></nav>
+</main>
+<footer class="sitefoot"><p><span class="ua">Untold Archive</span></p><p>Материалы из библиотеки Untold Archive — каталог нерассказанных историй:<br>тайны, расследования, космос, кино.</p><p><a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener">UntoldArchive.com/ru</a></p></footer>
+<div class="controls" role="toolbar" aria-label="Настройки чтения"><button data-fs-dec title="Уменьшить шрифт">A−</button><button data-fs-inc title="Увеличить шрифт">A+</button><button data-theme-toggle title="Сменить тему">☾</button><button data-to-top title="Наверх">↑</button></div>
+<script>(function () {
+  var root = document.documentElement;
+
+  /* --- тема --- */
+  var themeBtn = document.querySelector('[data-theme-toggle]');
+  var saved = null;
+  try { saved = localStorage.getItem('ua-theme'); } catch (e) {}
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  function syncThemeBtn() {
+    if (!themeBtn) return;
+    themeBtn.textContent = root.getAttribute('data-theme') === 'light' ? '☀' : '☾';
+    themeBtn.title = root.getAttribute('data-theme') === 'light' ? 'Тёмная тема' : 'Светлая тема (бумага)';
+  }
+  syncThemeBtn();
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('ua-theme', next); } catch (e) {}
+    syncThemeBtn();
+  });
+
+  /* --- размер шрифта --- */
+  var MIN = 16, MAX = 25, DEF = 19;
+  var stored = null;
+  try { stored = parseInt(localStorage.getItem('ua-fs'), 10); } catch (e) {}
+  var fs = (stored >= MIN && stored <= MAX) ? stored : DEF;
+  function applyFs() { root.style.setProperty('--fs', fs + 'px'); }
+  applyFs();
+  function stepFs(d) {
+    fs = Math.min(MAX, Math.max(MIN, fs + d));
+    applyFs();
+    try { localStorage.setItem('ua-fs', String(fs)); } catch (e) {}
+  }
+  var inc = document.querySelector('[data-fs-inc]');
+  var dec = document.querySelector('[data-fs-dec]');
+  if (inc) inc.addEventListener('click', function () { stepFs(1); });
+  if (dec) dec.addEventListener('click', function () { stepFs(-1); });
+
+  /* --- прогресс чтения --- */
+  var bar = document.getElementById('progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    if (bar) bar.style.width = Math.min(100, Math.max(0, p)) + '%';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* --- подсветка активного пункта меню --- */
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var links = document.querySelectorAll('.mainnav a');
+  for (var i = 0; i < links.length; i++) {
+    var href = links[i].getAttribute('href');
+    if (href === page) links[i].classList.add('active');
+  }
+
+  /* --- наверх --- */
+  var top = document.querySelector('[data-to-top]');
+  if (top) top.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
