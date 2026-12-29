@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ru" data-theme="parchment">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пер Лагерквист — Варавва</title>
+    <meta
+      name="description"
+      content="Многостраничное литературное издание-путеводитель по роману Пера Лагерквиста «Варавва» с удобным режимом чтения, закладками и комментариями."
+    />
+    <meta property="og:title" content="Пер Лагерквист — Варавва" />
+    <meta
+      property="og:description"
+      content="Многостраничное литературное издание-путеводитель по роману Пера Лагерквиста «Варавва» с удобным режимом чтения, закладками и комментариями."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem("barabbas_reader_prefs_v1") || "null");
+          if (p && p.theme) document.documentElement.setAttribute("data-theme", p.theme);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="site-brand">Варавва</a>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="contents.html" class="nav-link">Оглавление</a>
+          <a href="author.html" class="nav-link">Автор</a>
+          <a href="characters.html" class="nav-link">Герои</a>
+          <a href="themes.html" class="nav-link">Темы</a>
+          <a href="notes.html" class="nav-link">Комментарии</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="chapter-1.html" class="btn btn-primary">Читать</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            data-mobile-menu-open
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav-backdrop" data-mobile-menu-close></div>
+      <div class="mobile-nav-panel">
+        <div class="mobile-nav-head">
+          <span class="mobile-nav-title">Варавва</span>
+          <button type="button" class="drawer-close" data-mobile-menu-close aria-label="Закрыть меню">×</button>
+        </div>
+        <div class="mobile-nav-links">
+          <a href="index.html" class="mobile-nav-link is-active">Главная</a>
+          <a href="contents.html" class="mobile-nav-link">Оглавление и закладки</a>
+          <a href="author.html" class="mobile-nav-link">Об авторе</a>
+          <a href="characters.html" class="mobile-nav-link">Действующие лица</a>
+          <a href="themes.html" class="mobile-nav-link">Темы и символы</a>
+          <a href="notes.html" class="mobile-nav-link">Комментарии и хронология</a>
+        </div>
+        <div class="mobile-nav-sub">
+          <span class="mobile-nav-sub-label">Главы издания</span>
+          <a href="chapter-1.html" class="mobile-chapter-link">I. Свет и тень Голгофы</a>
+          <a href="chapter-2.html" class="mobile-chapter-link">II. Иерусалим после казни</a>
+          <a href="chapter-3.html" class="mobile-chapter-link">III. Свидетельство Лазаря</a>
+          <a href="chapter-4.html" class="mobile-chapter-link">IV. В глубине медных рудников</a>
+          <a href="chapter-5.html" class="mobile-chapter-link">V. Огонь над Римом</a>
+          <a href="chapter-6.html" class="mobile-chapter-link">VI. Ночь перед рассветом</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- Титульный разворот -->
+      <section class="hero-cover">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div>
+                <span class="kicker">Пер Лагерквист · Роман 1950 года</span>
+                <h1 class="hero-title">Варавва</h1>
+                <p class="hero-subtitle">
+                  Подробное литературное чтение и разбор одного из самых суровых романов XX века — о человеке,
+                  которому подарили жизнь ценой чужой смерти, и о долгой ночи сомнения, из которой так трудно
+                  вырваться к свету.
+                </p>
+
+                <div class="hero-actions">
+                  <a href="chapter-1.html" class="btn btn-primary">Начать с первой главы</a>
+                  <button type="button" class="btn btn-ghost" data-open-reader-settings>
+                    Настройки чтения
+                  </button>
+                </div>
+
+                <div class="hero-continue" data-continue-slot></div>
+              </div>
+
+              <div class="hero-meta-row">
+                <div>
+                  <div class="hero-stat-label">Главы</div>
+                  <div class="hero-stat-value">6 частей</div>
+                </div>
+                <div>
+                  <div class="hero-stat-label">Время чтения</div>
+                  <div class="hero-stat-value">~45 мин</div>
+                </div>
+                <div>
+                  <div class="hero-stat-label">Премия</div>
+                  <div class="hero-stat-value">Нобель, 1951</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-media-col">
+              <figure>
+                <div class="media-frame hero-portrait">
+                  <img
+                    src="src/assets/images/cover_barabbas_portrait_1798544090948.jpg"
+                    alt="Портрет Вараввы в полумраке у каменной стены при свете свечи"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="media-fallback">Варавва — Пер Лагерквист</div>
+                </div>
+                <figcaption class="figure-caption">
+                  Илл. 1. Оправданный разбойник, осуждённый жить под тенью чужого креста.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Эпиграф и панорама -->
+      <section class="section-band">
+        <div class="container">
+          <figure style="margin: 0 0 40px;">
+            <div class="media-frame panorama-figure">
+              <img
+                src="src/assets/images/hero_golgotha_dusk_1798544091006.jpg"
+                alt="Сумеречный каменистый холм Иудеи с тремя далёкими силуэтами крестов в тумане"
+                referrerpolicy="no-referrer"
+              />
+              <div class="media-fallback">Голгофа на закате</div>
+            </div>
+            <figcaption class="figure-caption">
+              Илл. 2. Холм за городской стеной Иерусалима после полуденного затмения.
+            </figcaption>
+          </figure>
+
+          <div class="epigraph-block">
+            <p class="epigraph-quote">
+              «Тот, кто хочет верить, но не может, несёт в себе не меньшую тяжесть, чем тот, кто верит вопреки всему.»
+            </p>
+            <p class="epigraph-source">
+              Мотив романа «Варавва» · Литературное издание для вдумчивого чтения
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Структура глав -->
+      <section class="section-band">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Повествование</span>
+              <h2 class="section-title">Шесть глав пути</h2>
+            </div>
+            <a href="contents.html" class="section-link">Полное оглавление и закладки →</a>
+          </div>
+
+          <div class="chapter-list">
+            <a href="chapter-1.html" class="chapter-row">
+              <span class="chapter-num">I</span>
+              <div>
+                <h3 class="chapter-row-title">Свет и тень Голгофы</h3>
+                <p class="chapter-row-excerpt">
+                  День казни, внезапная тьма над холмом и необъяснимая связь, которая возникает между
+                  освобождённым пленником и распятым человеком из Назарета.
+                </p>
+              </div>
+              <div class="chapter-row-meta">7 мин</div>
+            </a>
+
+            <a href="chapter-2.html" class="chapter-row">
+              <span class="chapter-num">II</span>
+              <div>
+                <h3 class="chapter-row-title">Иерусалим после казни</h3>
+                <p class="chapter-row-excerpt">
+                  Возвращение в таверну у городских стен, слух о пустой гробнице и тихое упорство
+                  девушки с заячьей губой.
+                </p>
+              </div>
+              <div class="chapter-row-meta">7 мин</div>
+            </a>
+
+            <a href="chapter-3.html" class="chapter-row">
+              <span class="chapter-num">III</span>
+              <div>
+                <h3 class="chapter-row-title">Свидетельство Лазаря</h3>
+                <p class="chapter-row-excerpt">
+                  Встреча с тем, кто уже видел пустоту по ту сторону смерти, тайное собрание в горах и
+                  расправа, которую Варавва не сумел остановить.
+                </p>
+              </div>
+              <div class="chapter-row-meta">8 мин</div>
+            </a>
+
+            <a href="chapter-4.html" class="chapter-row">
+              <span class="chapter-num">IV</span>
+              <div>
+                <h3 class="chapter-row-title">В глубине медных рудников</h3>
+                <p class="chapter-row-excerpt">
+                  Годы неволи на острове Кипр, одна цепь с рабом Сааком и имя чужого бога,
+                  выцарапанное на свинцовом жетоне.
+                </p>
+              </div>
+              <div class="chapter-row-meta">8 мин</div>
+            </a>
+
+            <a href="chapter-5.html" class="chapter-row">
+              <span class="chapter-num">V</span>
+              <div>
+                <h3 class="chapter-row-title">Огонь над Римом</h3>
+                <p class="chapter-row-excerpt">
+                  Призрачная свобода в чужом доме, зарево ночного пожара и роковое заблуждение,
+                  заставившее Варавву подхватить факел.
+                </p>
+              </div>
+              <div class="chapter-row-meta">7 мин</div>
+            </a>
+
+            <a href="chapter-6.html" class="chapter-row">
+              <span class="chapter-num">VI</span>
+              <div>
+                <h3 class="chapter-row-title">Ночь перед рассветом</h3>
+                <p class="chapter-row-excerpt">
+                  Последняя темница, встреча с апостолом Петром и прощальный шёпот, обращённый
+                  не к небу, а к самой темноте.
+                </p>
+              </div>
+              <div class="chapter-row-meta">7 мин</div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Атмосферная пара -->
+      <section class="section-band">
+        <div class="container">
+          <div class="editorial-duo">
+            <article>
+              <a href="chapter-2.html">
+                <figure>
+                  <div class="media-frame duo-figure">
+                    <img
+                      src="src/assets/images/jerusalem_alley_night_1798544091991.jpg"
+                      alt="Узкая каменная улочка древнего Иерусалима в сумерках с тусклой масляной лампадой"
+                      referrerpolicy="no-referrer"
+                    />
+                    <div class="media-fallback">Иерусалим в сумерках</div>
+                  </div>
+                </figure>
+                <div class="meta-line">
+                  <span>Глава II</span>
+                  <span class="meta-sep">·</span>
+                  <span>Иудея</span>
+                </div>
+                <h3 class="dossier-title" style="margin-top: 8px;">Каменные переулки и пустые дворы</h3>
+                <p class="dossier-desc" style="margin-top: 8px;">
+                  Даже после помилования Варавва не находит прежней безопасности: его преследуют не стражники,
+                  а тишина и взгляды свидетелей.
+                </p>
+              </a>
+            </article>
+
+            <article>
+              <a href="chapter-4.html">
+                <figure>
+                  <div class="media-frame duo-figure">
+                    <img
+                      src="src/assets/images/cyprus_copper_mines_1798544092529.jpg"
+                      alt="Подземный медный рудник на Кипре с единственным лучом света и тяжёлой цепью"
+                      referrerpolicy="no-referrer"
+                    />
+                    <div class="media-fallback">Медные рудники Кипра</div>
+                  </div>
+                </figure>
+                <div class="meta-line">
+                  <span>Глава IV</span>
+                  <span class="meta-sep">·</span>
+                  <span>Кипр</span>
+                </div>
+                <h3 class="dossier-title" style="margin-top: 8px;">Подземелье, где рождается знак</h3>
+                <p class="dossier-desc" style="margin-top: 8px;">
+                  В тесной темноте шахты рядом с армянским рабом Сааком Варавва впервые решается коснуться
+                  чужой веры руками — но не сердцем.
+                </p>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Справочные материалы -->
+      <section class="section-band" style="border-bottom: 0;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Приложение к чтению</span>
+              <h2 class="section-title">Вокруг романа</h2>
+            </div>
+          </div>
+
+          <div class="dossier-grid">
+            <a href="author.html" class="dossier-item">
+              <span class="meta-line">Пер Лагерквист · 1891–1974</span>
+              <h3 class="dossier-title">Об авторе и книге</h3>
+              <p class="dossier-desc">
+                Путь шведского писателя от строгого модерна до философских притч, принесших ему
+                Нобелевскую премию 1951 года.
+              </p>
+              <span class="dossier-foot">Читать очерк →</span>
+            </a>
+
+            <a href="characters.html" class="dossier-item">
+              <span class="meta-line">Портреты и связи</span>
+              <h3 class="dossier-title">Действующие лица</h3>
+              <p class="dossier-desc">
+                Варавва, девушка с заячьей губой, Саак, Лазарь, Пётр и безымянные свидетели,
+                каждый из которых по-своему задаёт вопрос о вере.
+              </p>
+              <span class="dossier-foot">Открыть галерею →</span>
+            </a>
+
+            <a href="themes.html" class="dossier-item">
+              <span class="meta-line">Поэтика и смысл</span>
+              <h3 class="dossier-title">Темы и символы</h3>
+              <p class="dossier-desc">
+                Свет и мрак, цепи и свобода, безмолвное прощение и пожар Рима — разбор сквозных
+                образов, держащих внутреннюю архитектуру романа.
+              </p>
+              <span class="dossier-foot">Перейти к разбору →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-archive-title">Untold Archive</h2>
+            <p class="footer-archive-text">
+              Это издание подготовлено для библиотеки Untold Archive — каталога нерассказанных историй:
+              тайны, расследования, космос, кино.
+            </p>
+            <a
+              href="https://untoldarchive.com/ru"
+              class="footer-archive-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              UntoldArchive.com/ru
+            </a>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Главы</h3>
+            <ul class="footer-links">
+              <li><a href="chapter-1.html">I. Свет и тень Голгофы</a></li>
+              <li><a href="chapter-2.html">II. Иерусалим после казни</a></li>
+              <li><a href="chapter-3.html">III. Свидетельство Лазаря</a></li>
+              <li><a href="chapter-4.html">IV. В глубине медных рудников</a></li>
+              <li><a href="chapter-5.html">V. Огонь над Римом</a></li>
+              <li><a href="chapter-6.html">VI. Ночь перед рассветом</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Разделы</h3>
+            <ul class="footer-links">
+              <li><a href="contents.html">Оглавление и закладки</a></li>
+              <li><a href="author.html">Об авторе</a></li>
+              <li><a href="characters.html">Действующие лица</a></li>
+              <li><a href="themes.html">Темы и символы</a></li>
+              <li><a href="notes.html">Комментарии и хронология</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Пер Лагерквист — «Варавва» · Литературный путеводитель и пересказ</span>
+          <span>Из библиотеки Untold Archive</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/reader.js"></script>
+  </body>
+</html>
