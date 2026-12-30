@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главные темы и вопросы для обсуждения — Фредрик Бакман</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-page="themes">
+
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Фредрик Бакман</span>
+        <span class="brand-title">Бабушка велела кланяться</span>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a class="nav-link" data-nav-id="index" href="index.html">Главная</a>
+        <a class="nav-link" data-nav-id="story" href="story.html">Путь писем</a>
+        <a class="nav-link" data-nav-id="chapters" href="chapters.html">Главы и запахи</a>
+        <a class="nav-link" data-nav-id="world" href="world.html">Просонье</a>
+        <a class="nav-link" data-nav-id="characters" href="characters.html">Герои</a>
+        <a class="nav-link active" data-nav-id="themes" href="themes.html">Темы</a>
+        <a class="nav-link" data-nav-id="about" href="about.html">О книге</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="bookmark-page-btn" type="button">В закладки</button>
+        <button class="icon-btn" id="settings-toggle-btn" type="button" title="Настройки чтения">Чтение</button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button">Меню</button>
+      </div>
+    </div>
+    <div class="reader-toolbar" id="reader-toolbar">
+      <div class="toolbar-group">
+        <span>Фон:</span>
+        <button class="tool-chip" type="button" data-theme-btn="paper">Бумага</button>
+        <button class="tool-chip" type="button" data-theme-btn="sepia">Сепия</button>
+        <button class="tool-chip" type="button" data-theme-btn="night">Ночь</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Шрифт:</span>
+        <button class="tool-chip" type="button" id="font-dec">A−</button>
+        <span id="font-size-label">19px</span>
+        <button class="tool-chip" type="button" id="font-inc">A+</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Полоса:</span>
+        <button class="tool-chip" type="button" data-width-btn="narrow">Узкая</button>
+        <button class="tool-chip" type="button" data-width-btn="wide">Широкая</button>
+        <button class="tool-chip" type="button" id="focus-toggle-btn">Фокус</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+
+    <div class="page-head">
+      <div class="page-eyebrow">Раздел 5 • Смыслы и читательский клуб</div>
+      <h1>Темы, мотивы и вопросы</h1>
+      <p>Ключевые идеи романа и список вопросов для вдумчивого чтения или обсуждения с друзьями.</p>
+    </div>
+
+    <div class="reader-column">
+      <h2>Право быть непохожим</h2>
+      <p class="lead-cap">Через всю книгу проходит простая и тёплая мысль: людям не нужно быть удобными, чтобы заслуживать любовь. Эльса слишком взрослая для сверстников, бабушка — слишком шумная и дерзкая для соседей, Бритт-Мари — слишком правильная. Бакман не пытается их «исправить». Вместо этого он показывает, как за любым странным поведением прячется попытка защитить самое хрупкое.</p>
+
+      <h2>Прощение как работа памяти</h2>
+      <p>Название романа говорит об извинениях, но на самом деле история куда шире обычного «прости». Простить бабушку означает признать, что даже самый близкий человек может ошибаться. Простить соседа — значит перестать сводить его жизнь к одной неудачной фразе на лестничной клетке. И, наконец, прощение освобождает место для будущего: жизнь Эльсы не заканчивается вместе с бабушкиной сказкой.</p>
+
+      <h2>Наследие Астрид Линдгрен</h2>
+      <p>Шведский писатель не скрывал, что роман стал для него знаком благодарности Астрид Линдгрен. Сочетание озорного юмора, абсолютной серьёзности по отношению к детским страхам и нежности к одиноким взрослым делает эту книгу узнаваемой частью большой скандинавской традиции.</p>
+
+      <h2>Вопросы для обсуждения</h2>
+      <p>Отмечайте вопросы, которые уже успели обдумать или обсудить на встрече книжного клуба:</p>
+      <label class="check-item" data-check="q1"><input type="checkbox"><span class="check-title">Почему бабушка выбрала именно форму писем с извинениями, а не откровенный разговор при жизни?</span></label>
+      <label class="check-item" data-check="q2"><input type="checkbox"><span class="check-title">Где для вас проходит граница между спасительным вымыслом и бегством от реальности?</span></label>
+      <label class="check-item" data-check="q3"><input type="checkbox"><span class="check-title">Кого из соседей дома вам сложнее всего понять в начале книги и как меняется отношение к финалу?</span></label>
+      <label class="check-item" data-check="q4"><input type="checkbox"><span class="check-title">Какие качества делают бабушку одновременно уязвимой и настоящим супергероем?</span></label>
+      <label class="check-item" data-check="q5"><input type="checkbox"><span class="check-title">Как запахи в названиях глав влияют на восприятие сюжета?</span></label>
+    </div>
+    <div class="page-pager"><a class="pager-btn" href="characters.html"><small>← Назад</small><strong>Герои</strong></a><a class="pager-btn" style="text-align:right" href="about.html"><small>Далее →</small><strong>О книге</strong></a></div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links"><a href="index.html">Главная</a> <a href="story.html">Путь писем</a> <a href="chapters.html">Главы и запахи</a> <a href="world.html">Просонье</a> <a href="characters.html">Герои</a> <a href="themes.html">Темы</a> <a href="about.html">О книге</a></div>
+      <div class="footer-archive">
+        Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+        <br>
+        <a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="ua-toast"></div>
+
+  <script src="js/reader.js"></script>
+</body>
+</html>

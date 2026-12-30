@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оглавление и ароматы глав — Фредрик Бакман</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-page="chapters">
+
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Фредрик Бакман</span>
+        <span class="brand-title">Бабушка велела кланяться</span>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a class="nav-link" data-nav-id="index" href="index.html">Главная</a>
+        <a class="nav-link" data-nav-id="story" href="story.html">Путь писем</a>
+        <a class="nav-link active" data-nav-id="chapters" href="chapters.html">Главы и запахи</a>
+        <a class="nav-link" data-nav-id="world" href="world.html">Просонье</a>
+        <a class="nav-link" data-nav-id="characters" href="characters.html">Герои</a>
+        <a class="nav-link" data-nav-id="themes" href="themes.html">Темы</a>
+        <a class="nav-link" data-nav-id="about" href="about.html">О книге</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="bookmark-page-btn" type="button">В закладки</button>
+        <button class="icon-btn" id="settings-toggle-btn" type="button" title="Настройки чтения">Чтение</button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button">Меню</button>
+      </div>
+    </div>
+    <div class="reader-toolbar" id="reader-toolbar">
+      <div class="toolbar-group">
+        <span>Фон:</span>
+        <button class="tool-chip" type="button" data-theme-btn="paper">Бумага</button>
+        <button class="tool-chip" type="button" data-theme-btn="sepia">Сепия</button>
+        <button class="tool-chip" type="button" data-theme-btn="night">Ночь</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Шрифт:</span>
+        <button class="tool-chip" type="button" id="font-dec">A−</button>
+        <span id="font-size-label">19px</span>
+        <button class="tool-chip" type="button" id="font-inc">A+</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Полоса:</span>
+        <button class="tool-chip" type="button" data-width-btn="narrow">Узкая</button>
+        <button class="tool-chip" type="button" data-width-btn="wide">Широкая</button>
+        <button class="tool-chip" type="button" id="focus-toggle-btn">Фокус</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+
+    <div class="page-head">
+      <div class="page-eyebrow">Раздел 2 • Навигатор чтения</div>
+      <h1>Оглавление и ароматы глав</h1>
+      <p>В книге Фредрика Бакмана главы названы по запахам — от резких и повседневных до сладких и родных. Нажимайте на карточки, чтобы отмечать прочитанное.</p>
+    </div>
+
+    <div class="reader-column">
+      <p>Эльса воспринимает мир обострённо, и память о событиях часто закрепляется через запах. Утро пахнет кофе, больничный коридор — моющим средством, бабушкин дом — табаком, старыми книгами и уютом, а ожидание чуда — плюшкой с корицей и какао. Такая структура работает как чувственный дневник: перелистывая оглавление, читатель заранее чувствует смену настроения.</p>
+      <div class="callout">
+        <div class="callout-label">Трекер чтения</div>
+        <p id="aroma-counter">Отмечено: 0 из 34</p>
+      </div>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="aroma-search" placeholder="Найти главу по названию (например, «корицей» или «бабушка»)...">
+    </div>
+
+    <div class="aroma-grid">
+      <div class="aroma-pill" data-aroma="01"><span>Табак</span><span class="aroma-num">01</span></div>
+      <div class="aroma-pill" data-aroma="02"><span>Обезьяна</span><span class="aroma-num">02</span></div>
+      <div class="aroma-pill" data-aroma="03"><span>Кофе</span><span class="aroma-num">03</span></div>
+      <div class="aroma-pill" data-aroma="04"><span>Пиво</span><span class="aroma-num">04</span></div>
+      <div class="aroma-pill" data-aroma="05"><span>Лилии</span><span class="aroma-num">05</span></div>
+      <div class="aroma-pill" data-aroma="06"><span>Моющее средство</span><span class="aroma-num">06</span></div>
+      <div class="aroma-pill" data-aroma="07"><span>Кожа</span><span class="aroma-num">07</span></div>
+      <div class="aroma-pill" data-aroma="08"><span>Резина</span><span class="aroma-num">08</span></div>
+      <div class="aroma-pill" data-aroma="09"><span>Мыло</span><span class="aroma-num">09</span></div>
+      <div class="aroma-pill" data-aroma="10"><span>Гель</span><span class="aroma-num">10</span></div>
+      <div class="aroma-pill" data-aroma="11"><span>Протеиновые батончики</span><span class="aroma-num">11</span></div>
+      <div class="aroma-pill" data-aroma="12"><span>Ментол</span><span class="aroma-num">12</span></div>
+      <div class="aroma-pill" data-aroma="13"><span>Вино</span><span class="aroma-num">13</span></div>
+      <div class="aroma-pill" data-aroma="14"><span>Снюс</span><span class="aroma-num">14</span></div>
+      <div class="aroma-pill" data-aroma="15"><span>Стружки</span><span class="aroma-num">15</span></div>
+      <div class="aroma-pill" data-aroma="16"><span>Пыль</span><span class="aroma-num">16</span></div>
+      <div class="aroma-pill" data-aroma="17"><span>Плюшка с корицей</span><span class="aroma-num">17</span></div>
+      <div class="aroma-pill" data-aroma="18"><span>Дым</span><span class="aroma-num">18</span></div>
+      <div class="aroma-pill" data-aroma="19"><span>Бисквитное тесто</span><span class="aroma-num">19</span></div>
+      <div class="aroma-pill" data-aroma="20"><span>Магазин одежды</span><span class="aroma-num">20</span></div>
+      <div class="aroma-pill" data-aroma="21"><span>Воск</span><span class="aroma-num">21</span></div>
+      <div class="aroma-pill" data-aroma="22"><span>Какао</span><span class="aroma-num">22</span></div>
+      <div class="aroma-pill" data-aroma="23"><span>Тряпка</span><span class="aroma-num">23</span></div>
+      <div class="aroma-pill" data-aroma="24"><span>Мечты</span><span class="aroma-num">24</span></div>
+      <div class="aroma-pill" data-aroma="25"><span>Елка</span><span class="aroma-num">25</span></div>
+      <div class="aroma-pill" data-aroma="26"><span>Пицца</span><span class="aroma-num">26</span></div>
+      <div class="aroma-pill" data-aroma="27"><span>Глёг</span><span class="aroma-num">27</span></div>
+      <div class="aroma-pill" data-aroma="28"><span>Картошка</span><span class="aroma-num">28</span></div>
+      <div class="aroma-pill" data-aroma="29"><span>Меренги</span><span class="aroma-num">29</span></div>
+      <div class="aroma-pill" data-aroma="30"><span>Духи</span><span class="aroma-num">30</span></div>
+      <div class="aroma-pill" data-aroma="31"><span>Ореховый пирог</span><span class="aroma-num">31</span></div>
+      <div class="aroma-pill" data-aroma="32"><span>Мороженое</span><span class="aroma-num">32</span></div>
+      <div class="aroma-pill" data-aroma="33"><span>Младенец</span><span class="aroma-num">33</span></div>
+      <div class="aroma-pill" data-aroma="34"><span>Бабушка</span><span class="aroma-num">34</span></div>
+    </div>
+
+    <div class="reader-column">
+      <h2>Три волны настроения</h2>
+      <p>Если присмотреться к порядку названий, можно заметить ритм книги. Первые главы («Табак», «Обезьяна», «Кофе», «Пиво», «Лилии», «Моющее средство») резкие и контрастные: в них много реальности, больницы и подростковых колкостей. Середина («Плюшка с корицей», «Бисквитное тесто», «Какао», «Мечты», «Елка») согревает, словно кухня, где после долгой прогулки сушат варежки. А финал («Меренги», «Ореховый пирог», «Мороженое», «Младенец», «Бабушка») звучит нежно и светло, оставляя ощущение тихой благодарности.</p>
+    </div>
+    <div class="page-pager"><a class="pager-btn" href="story.html"><small>← Назад</small><strong>Путь писем</strong></a><a class="pager-btn" style="text-align:right" href="world.html"><small>Далее →</small><strong>Просонье</strong></a></div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links"><a href="index.html">Главная</a> <a href="story.html">Путь писем</a> <a href="chapters.html">Главы и запахи</a> <a href="world.html">Просонье</a> <a href="characters.html">Герои</a> <a href="themes.html">Темы</a> <a href="about.html">О книге</a></div>
+      <div class="footer-archive">
+        Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+        <br>
+        <a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="ua-toast"></div>
+
+  <script src="js/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жители дома и герои романа — Фредрик Бакман</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-page="characters">
+
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Фредрик Бакман</span>
+        <span class="brand-title">Бабушка велела кланяться</span>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a class="nav-link" data-nav-id="index" href="index.html">Главная</a>
+        <a class="nav-link" data-nav-id="story" href="story.html">Путь писем</a>
+        <a class="nav-link" data-nav-id="chapters" href="chapters.html">Главы и запахи</a>
+        <a class="nav-link" data-nav-id="world" href="world.html">Просонье</a>
+        <a class="nav-link active" data-nav-id="characters" href="characters.html">Герои</a>
+        <a class="nav-link" data-nav-id="themes" href="themes.html">Темы</a>
+        <a class="nav-link" data-nav-id="about" href="about.html">О книге</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="bookmark-page-btn" type="button">В закладки</button>
+        <button class="icon-btn" id="settings-toggle-btn" type="button" title="Настройки чтения">Чтение</button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button">Меню</button>
+      </div>
+    </div>
+    <div class="reader-toolbar" id="reader-toolbar">
+      <div class="toolbar-group">
+        <span>Фон:</span>
+        <button class="tool-chip" type="button" data-theme-btn="paper">Бумага</button>
+        <button class="tool-chip" type="button" data-theme-btn="sepia">Сепия</button>
+        <button class="tool-chip" type="button" data-theme-btn="night">Ночь</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Шрифт:</span>
+        <button class="tool-chip" type="button" id="font-dec">A−</button>
+        <span id="font-size-label">19px</span>
+        <button class="tool-chip" type="button" id="font-inc">A+</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Полоса:</span>
+        <button class="tool-chip" type="button" data-width-btn="narrow">Узкая</button>
+        <button class="tool-chip" type="button" data-width-btn="wide">Широкая</button>
+        <button class="tool-chip" type="button" id="focus-toggle-btn">Фокус</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+
+    <div class="page-head">
+      <div class="page-eyebrow">Раздел 4 • Обитатели девятиквартирного дома</div>
+      <h1>Жители дома и герои</h1>
+      <p>Фильтруйте карточки по ролям или ищите нужное имя, чтобы восстановить все ниточки соседских связей.</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="char-search" placeholder="Поиск по имени или роли...">
+    </div>
+
+    <div class="filter-bar" data-filter-group="characters">
+      <button class="filter-btn active" type="button" data-cat="all">Все герои</button>
+      <button class="filter-btn" type="button" data-cat="family">Семья Эльсы</button>
+      <button class="filter-btn" type="button" data-cat="neighbors">Соседи</button>
+      <button class="filter-btn" type="button" data-cat="friends">Друзья и союзники</button>
+    </div>
+
+    <div class="card-grid">
+      <article class="card" data-group="characters" data-category="family">
+        <span class="card-tag">Главная героиня</span>
+        <h3>Эльса</h3>
+        <p>Почти восьмилетняя девочка, которая говорит слишком умно для своего возраста, носит шарф Гриффиндора и не умеет мириться с несправедливостью. Доставка бабушкиных писем становится её первым большим взрослением.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="family">
+        <span class="card-tag">Супергерой</span>
+        <h3>Бабушка</h3>
+        <p>Семьдесят семь лет, бывший хирург, бунтарка с сигаретой и автор целого королевства Просонье. По признанию самого Бакмана, в её характере есть отголосок того, какой могла бы стать повзрослевшая Пеппи Длинныйчулок.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="family">
+        <span class="card-tag">Семья</span>
+        <h3>Мама и Джордж</h3>
+        <p>Мама Эльсы — собрана, сдержана и привыкла всё держать под контролем; она полная противоположность своей матери. Рядом с ней Джордж, который искренне старается стать для Эльсы доброй опорой.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="neighbors">
+        <span class="card-tag">Соседи сверху</span>
+        <h3>Бритт-Мари и Кент</h3>
+        <p>Чопорная перфекционистка, одержимая чистотой и порядком в доме, и её муж, продвигающий идею кондоминиума. Позже Фредрик Бакман посвятил Бритт-Мари отдельный роман («Здесь была Бритт-Мари»).</p>
+      </article>
+      <article class="card" data-group="characters" data-category="neighbors">
+        <span class="card-tag">Сосед</span>
+        <h3>Альф</h3>
+        <p>Старший брат Кента, молчаливый и замкнутый человек, который давно не разговаривает с братом. Когда-то оба брата были влюблены в Бритт-Мари, и эта давняя трещина до сих пор делит подъезд.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="neighbors">
+        <span class="card-tag">Соседи снизу</span>
+        <h3>Леннарт и Мод</h3>
+        <p>Супружеская пара этажом ниже. Леннарт выпивает несчётное количество чашек кофе и выглядит так, будто только что выиграл в лотерею, а вместе с Мод они когда-то держали кафе рядом с бабушкиным госпиталем.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="friends">
+        <span class="card-tag">Друг</span>
+        <h3>Волк / Друг</h3>
+        <p>В доме обитают и те, кого поначалу пугаешься. Собака по кличке Друг, которую бабушка приютила в пустой квартире, и люди, прячущиеся за репутацией «монстров», оказываются самыми преданными защитниками.</p>
+      </article>
+      <article class="card" data-group="characters" data-category="friends">
+        <span class="card-tag">Новая подруга</span>
+        <h3>Алекс</h3>
+        <p>Ровесница Эльсы, с которой у неё впервые появляется настоящая детская дружба. Вместе девочки учатся не бояться тех, кто пытается обидеть слабых.</p>
+      </article>
+    </div>
+    <div class="page-pager"><a class="pager-btn" href="world.html"><small>← Назад</small><strong>Просонье</strong></a><a class="pager-btn" style="text-align:right" href="themes.html"><small>Далее →</small><strong>Темы</strong></a></div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links"><a href="index.html">Главная</a> <a href="story.html">Путь писем</a> <a href="chapters.html">Главы и запахи</a> <a href="world.html">Просонье</a> <a href="characters.html">Герои</a> <a href="themes.html">Темы</a> <a href="about.html">О книге</a></div>
+      <div class="footer-archive">
+        Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+        <br>
+        <a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="ua-toast"></div>
+
+  <script src="js/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путь писем и устройство сюжета — Фредрик Бакман</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-page="story">
+
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Фредрик Бакман</span>
+        <span class="brand-title">Бабушка велела кланяться</span>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a class="nav-link" data-nav-id="index" href="index.html">Главная</a>
+        <a class="nav-link active" data-nav-id="story" href="story.html">Путь писем</a>
+        <a class="nav-link" data-nav-id="chapters" href="chapters.html">Главы и запахи</a>
+        <a class="nav-link" data-nav-id="world" href="world.html">Просонье</a>
+        <a class="nav-link" data-nav-id="characters" href="characters.html">Герои</a>
+        <a class="nav-link" data-nav-id="themes" href="themes.html">Темы</a>
+        <a class="nav-link" data-nav-id="about" href="about.html">О книге</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="bookmark-page-btn" type="button">В закладки</button>
+        <button class="icon-btn" id="settings-toggle-btn" type="button" title="Настройки чтения">Чтение</button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button">Меню</button>
+      </div>
+    </div>
+    <div class="reader-toolbar" id="reader-toolbar">
+      <div class="toolbar-group">
+        <span>Фон:</span>
+        <button class="tool-chip" type="button" data-theme-btn="paper">Бумага</button>
+        <button class="tool-chip" type="button" data-theme-btn="sepia">Сепия</button>
+        <button class="tool-chip" type="button" data-theme-btn="night">Ночь</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Шрифт:</span>
+        <button class="tool-chip" type="button" id="font-dec">A−</button>
+        <span id="font-size-label">19px</span>
+        <button class="tool-chip" type="button" id="font-inc">A+</button>
+      </div>
+      <div class="toolbar-group">
+        <span>Полоса:</span>
+        <button class="tool-chip" type="button" data-width-btn="narrow">Узкая</button>
+        <button class="tool-chip" type="button" data-width-btn="wide">Широкая</button>
+        <button class="tool-chip" type="button" id="focus-toggle-btn">Фокус</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+
+    <div class="page-head">
+      <div class="page-eyebrow">Раздел 1 • Композиция романа</div>
+      <h1>Путь писем и устройство сюжета</h1>
+      <p>Как детская игра в секретные поручения превращается в расследование прошлого собственного дома.</p>
+    </div>
+
+    <div class="reader-column">
+      <p class="lead-cap">Бакман строит повествование на двойном зрении. С одной стороны, перед нами повседневная жизнь шведского дома: собрания жильцов, споры о создании кондоминиума, школьные обиды из-за шарфа Гриффиндора и неловкие разговоры разведённых родителей. С другой — грандиозная сказка, которую бабушка плела для внучки всякий раз, когда Эльса боялась засыпать.</p>
+      <p>Связующим мостом между двумя мирами становятся письма. Бабушка заранее просит Эльсу разнести их после её смерти, и каждый конверт сначала кажется простой извинительной запиской — ведь старушка успела насолить почти каждому соседу. Но шаг за шагом выясняется, что бабушка просит прощения за куда более глубокие вещи: за промолчавшие годы, за чужие жертвы, за свою упрямую независимость.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-step">Этап 1 • Начало</div>
+          <h3>Ночной побег и больничная палата</h3>
+          <p>История начинается с того, что бабушка сбегает из больницы в зоопарк, чтобы поддержать внучку после школьной ссоры. Эта выходка сразу задаёт тон их отношениям: любовь бабушки громкая, безрассудная и абсолютно безусловная.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-step">Этап 2 • Первые конверты</div>
+          <h3>Встреча с «чудовищами» по соседству</h3>
+          <p>Получив задание, Эльса отправляется по лестничным клеткам. Те, кого она раньше считала странными, сердитыми или закрытыми, постепенно обретают объём и голос. За грубоватой оболочкой оказываются старые раны, о которых дети обычно не догадываются.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-step">Этап 3 • Тайна дома</div>
+          <h3>Прошлое бабушки и девять квартир</h3>
+          <p>Выясняется, что бабушка давно связана со многими жильцами: с братьями Альфом и Кентом, с Бритт-Мари, с хозяевами кафе Леннартом и Мод. Даже сам дом оказывается вплетён в её молодость и эксцентричный выигрыш в покер.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-step">Этап 4 • Переход</div>
+          <h3>Сказка перестаёт быть щитом</h3>
+          <p>Когда Эльса узнаёт настоящую биографию бабушки — врача, спасавшего людей, но не всегда умевшего беречь близких — её образ супергероя не рушится, а взрослеет. Героиня учится любить человека целиком, вместе с его несовершенствами.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-step">Этап 5 • Финал</div>
+          <h3>Новая дружба и передача эстафеты</h3>
+          <p>Разрушив стены между соседями, Эльса преодолевает собственные страхи, обретает подругу Алекс и сама становится защитницей для другого ребёнка. Сказка продолжается — только теперь её рассказывает новое поколение.</p>
+        </div>
+      </div>
+
+      <h2>Почему письма работают сильнее прямой исповеди</h2>
+      <p>В романе письмо — это форма отложенной смелости. Бабушка слишком горда и порывиста, чтобы при жизни садиться за стол и спокойно объясняться, но она достаточно мудра, чтобы оставить право на примирение тем, кто остаётся. А доверив доставку семилетней девочке, она гарантирует: дверь откроют, письмо прочтут, а разговор наконец состоится.</p>
+    </div>
+    <div class="page-pager"><a class="pager-btn" href="index.html"><small>← Назад</small><strong>Главная</strong></a><a class="pager-btn" style="text-align:right" href="chapters.html"><small>Далее →</small><strong>Главы и запахи</strong></a></div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links"><a href="index.html">Главная</a> <a href="story.html">Путь писем</a> <a href="chapters.html">Главы и запахи</a> <a href="world.html">Просонье</a> <a href="characters.html">Герои</a> <a href="themes.html">Темы</a> <a href="about.html">О книге</a></div>
+      <div class="footer-archive">
+        Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+        <br>
+        <a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="ua-toast"></div>
+
+  <script src="js/reader.js"></script>
+</body>
+</html>
