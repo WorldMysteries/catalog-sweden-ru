@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Топография Копенгагена — Визит лейб-медика</title>
+    <meta name="description" content="Интерактивная схема памятных мест событий 1768–1772 годов: Кристиансборг, Хиршхольм, Кастеллет, Королевский сад, Эстерфэллед и Альтона." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script>try{var t=localStorage.getItem('vl_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('vl_font_size');if(s)document.documentElement.style.setProperty('--reader-size',s+'px');}catch(e){}</script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page-type="reference" data-page-title="Топография Копенгагена">
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark">Визит лейб-медика</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="01-altona.html" class="nav-link">Главы</a>
+          <a href="characters.html" class="nav-link">Лица</a>
+          <a href="timeline.html" class="nav-link">Хронология</a>
+          <a href="decrees.html" class="nav-link">Указы</a>
+          <a href="dossier.html" class="nav-link">О романе</a>
+        </nav>
+        <button type="button" class="header-action" data-open-drawer>Оглавление</button>
+      </div>
+      <div class="reading-progress-track" aria-hidden="true">
+        <div class="reading-progress-fill"></div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div class="page-header">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <span>Топография Копенгагена</span>
+          </nav>
+          <h1 class="page-title">Топография Копенгагена</h1>
+          <p class="page-deck">Шесть географических точек, между которыми замкнулась судьба Струэнзе: от вольной Альтоны на Эльбе до эшафота у городских валов</p>
+        </div>
+      </div>
+
+      <section class="section-block" style="padding-top: 36px;">
+        <div class="container">
+          <div class="map-layout">
+            <div class="map-frame">
+              <svg class="map-svg" viewBox="0 0 640 440" role="img" aria-label="Схема памятных мест Копенгагена и окрестностей">
+                <!-- Море Эресунн и каналы -->
+                <rect x="0" y="0" width="640" height="440" fill="none" />
+                <path d="M 410 0 L 640 0 L 640 440 L 340 440 C 370 360 400 310 415 260 C 428 215 395 160 410 0 Z" fill="var(--accent)" opacity="0.11" />
+                <path d="M 285 440 C 305 340 318 290 355 235 C 378 202 365 140 385 0" fill="none" stroke="var(--accent)" stroke-width="2" opacity="0.28" stroke-dasharray="5 5" />
+
+                <!-- Старые валы и линии улиц -->
+                <path d="M 110 340 L 185 160 L 320 92 L 392 125" fill="none" stroke="var(--border)" stroke-width="2" />
+                <path d="M 160 270 L 340 250 L 385 215" fill="none" stroke="var(--border)" stroke-width="1.5" />
+                <path d="M 230 140 L 290 315" fill="none" stroke="var(--border)" stroke-width="1.5" />
+                <circle cx="320" cy="248" r="10" fill="none" stroke="var(--border)" stroke-width="1" />
+
+                <!-- Направление к Альтоне (юго-запад) -->
+                <path d="M 18 395 L 155 395" fill="none" stroke="var(--ink-muted)" stroke-width="1" stroke-dasharray="3 4" />
+                <text x="485" y="210" font-family="Manrope, sans-serif" font-size="13" fill="var(--ink-muted)" opacity="0.75">Эресунн</text>
+                <text x="45" y="382" font-family="Manrope, sans-serif" font-size="11" fill="var(--ink-muted)">← 300 км на юг, к Эльбе</text>
+
+                <!-- Точки на карте -->
+                <g class="map-pin" data-place-id="hirsholm" tabindex="0" role="button" aria-label="Замок Хиршхольм">
+                  <circle cx="295" cy="52" r="9" />
+                  <text x="312" y="56">Хиршхольм (25 км на север)</text>
+                </g>
+
+                <g class="map-pin" data-place-id="osterfalled" tabindex="0" role="button" aria-label="Поле Эстерфэллед">
+                  <circle cx="220" cy="145" r="9" />
+                  <text x="108" y="138">Эстерфэллед</text>
+                </g>
+
+                <g class="map-pin" data-place-id="kastellet" tabindex="0" role="button" aria-label="Цитадель Кастеллет">
+                  <circle cx="366" cy="138" r="9" />
+                  <text x="383" y="142">Кастеллет</text>
+                </g>
+
+                <g class="map-pin" data-place-id="kongenshave" tabindex="0" role="button" aria-label="Королевский сад">
+                  <circle cx="268" cy="216" r="9" />
+                  <text x="134" y="220">Королевский сад</text>
+                </g>
+
+                <g class="map-pin is-active" data-place-id="christiansborg" tabindex="0" role="button" aria-label="Дворец Кристиансборг">
+                  <circle cx="322" cy="285" r="10" />
+                  <text x="340" y="290">Кристиансборг</text>
+                </g>
+
+                <g class="map-pin" data-place-id="altona" tabindex="0" role="button" aria-label="Альтона на Эльбе">
+                  <circle cx="88" cy="395" r="9" />
+                  <text x="106" y="418">Альтона (1757–1768)</text>
+                </g>
+              </svg>
+              <p class="fig-caption" style="margin-top: 12px;">
+                Нажмите на отметку на схеме или выберите место в списке справа, чтобы прочитать архивную справку.
+              </p>
+            </div>
+
+            <div>
+              <div class="map-detail" id="map-detail" aria-live="polite">
+                <span class="kicker" data-map-kicker>Политический центр · 1768–1772</span>
+                <h3 data-map-title>Дворец Кристиансборг</h3>
+                <p data-map-text style="font-size: 15.5px; line-height: 1.72; color: var(--ink-secondary); margin-bottom: 16px;">
+                  Огромная барочная резиденция на острове Слотсхольмен, где решалась судьба Датского королевства.
+                </p>
+                <div style="padding-top: 14px; border-top: 1px solid var(--border-subtle); font-family: var(--font-ui); font-size: 12.5px; color: var(--ink-muted);">
+                  <strong style="color: var(--ink);">Справка:</strong> <span data-map-fact></span>
+                </div>
+              </div>
+
+              <div class="place-list" aria-label="Список мест">
+                <button type="button" class="place-btn is-active" data-place-id="christiansborg">
+                  <span>Дворец Кристиансборг</span><span class="tabular">1768–1772</span>
+                </button>
+                <button type="button" class="place-btn" data-place-id="hirsholm">
+                  <span>Замок Хиршхольм</span><span class="tabular">1770–1771</span>
+                </button>
+                <button type="button" class="place-btn" data-place-id="kongenshave">
+                  <span>Королевский сад</span><span class="tabular">1770</span>
+                </button>
+                <button type="button" class="place-btn" data-place-id="kastellet">
+                  <span>Цитадель Кастеллет</span><span class="tabular">Янв — апр 1772</span>
+                </button>
+                <button type="button" class="place-btn" data-place-id="osterfalled">
+                  <span>Поле Эстерфэллед</span><span class="tabular">28 апр 1772</span>
+                </button>
+                <button type="button" class="place-btn" data-place-id="altona">
+                  <span>Альтона на Эльбе</span><span class="tabular">1757–1768</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-heading">Визит лейб-медика</div>
+            <p class="footer-note">Архивный путеводитель и историческая хроника к роману Пера Улова Энквиста (1999).</p>
+          </div>
+          <div>
+            <div class="footer-col-title">Главы</div>
+            <ul class="footer-links">
+              <li><a href="01-altona.html">01. Врач бедных в Альтоне</a></li>
+              <li><a href="02-court.html">02. Между безумием и короной</a></li>
+              <li><a href="03-royal-physician.html">03. Визит лейб-медика</a></li>
+              <li><a href="04-queen.html">04. Лето в Хиршхольме</a></li>
+              <li><a href="05-enlightenment.html">05. Год тысячи указов</a></li>
+              <li><a href="06-conspiracy.html">06. Ночь маскарада</a></li>
+              <li><a href="07-scaffold.html">07. Двадцать восьмое апреля</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title">Разделы</div>
+            <ul class="footer-links">
+              <li><a href="dossier.html">О романе и авторе</a></li>
+              <li><a href="characters.html">Действующие лица</a></li>
+              <li><a href="timeline.html">Хронология 1766–1775</a></li>
+              <li><a href="decrees.html">Реформы и указы</a></li>
+              <li><a href="copenhagen.html">Топография Копенгагена</a></li>
+              <li><a href="aftermath.html">Последствия и память</a></li>
+              <li><a href="bibliography.html">Источники и закладки</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-archive">
+          <div>Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</div>
+          <a href="https://untoldarchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/reader.js"></script>
+  </body>
+</html>
