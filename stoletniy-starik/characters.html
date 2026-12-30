@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица — Столетний старик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="characters">
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">100</span>
+      <span>Столетний старик</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Разделы книги">
+      <a href="index.html" data-nav="index" class="">Главная</a><a href="about.html" data-nav="about" class="">О книге</a><a href="plot.html" data-nav="plot" class="">Сюжет</a><a href="timeline.html" data-nav="timeline" class="">XX век</a><a href="characters.html" data-nav="characters" class="active">Герои</a><a href="themes.html" data-nav="themes" class="">Смыслы</a><a href="quotes.html" data-nav="quotes" class="">Цитаты</a><a href="guide.html" data-nav="guide" class="">Кино и гид</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="bookmark-btn" title="Сохранить закладку">Закладка</button>
+      <button type="button" class="icon-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-panel">Вид</button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню">Меню</button>
+    </div>
+  </div>
+  <div class="reader-panel" id="reader-panel">
+    <div class="reader-panel-inner">
+      <div class="control-group">
+        <span class="control-label">Бумага:</span>
+        <button type="button" class="chip-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="chip-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="chip-btn" data-set-theme="dark">Ночь</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Размер:</span>
+        <button type="button" class="chip-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span id="font-size-val" style="min-width:42px;text-align:center;">18 пт</span>
+        <button type="button" class="chip-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Шрифт:</span>
+        <button type="button" class="chip-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="chip-btn" data-set-font="sans">Гротеск</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Строка:</span>
+        <button type="button" class="chip-btn" data-set-width="narrow">Уже</button>
+        <button type="button" class="chip-btn" data-set-width="normal">Обычно</button>
+        <button type="button" class="chip-btn" data-set-width="wide">Шире</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="page-shell">
+    
+    <article class="reading-article">
+      <div class="kicker">Глава IV · Портретная галерея</div>
+      <h1>Действующие лица</h1>
+      <div class="meta-bar">
+        <span>Герои настоящего и прошлого</span>
+        <span>·</span>
+        <span>Отбор по роли</span>
+        <span>·</span>
+        <span>Время чтения: 6 мин</span>
+      </div>
+
+      <p>В мире Юнаса Юнассона провинциальные чудаки и мировые диктаторы соседствуют на равных. Выберите категорию, чтобы увидеть спутников Аллана, исторические фигуры или тех, кто идёт по следу чемодана.</p>
+
+      <div class="filter-bar" data-filter-group="chars">
+        <button type="button" class="chip-btn active" data-filter="all">Все персонажи</button>
+        <button type="button" class="chip-btn" data-filter="ally">Спутники побега</button>
+        <button type="button" class="chip-btn" data-filter="history">Исторические лица</button>
+        <button type="button" class="chip-btn" data-filter="foe">Преследователи</button>
+      </div>
+
+      <div class="cards-grid">
+        <div class="person-card" data-filter-item="chars" data-tags="ally">
+          <span class="person-tag">Главный герой</span>
+          <h3>Аллан Эммануэль Карлссон</h3>
+          <p>Столетний юбиляр, принципиально не интересующийся политикой, религией и чужими амбициями. Специалист по взрывчатке, ценитель спокойных застолий и невозмутимый оптимист, способный выйти сухим из любой переделки.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="ally">
+          <span class="person-tag">Спутник</span>
+          <h3>Юлиус Юнссон</h3>
+          <p>Пожилой бывший мелкий воришка, обитающий на тихой станции. Первый, кто без лишних вопросов принимает Аллана и с готовностью пускается с ним в авантюрное путешествие.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="ally">
+          <span class="person-tag">Спутник</span>
+          <h3>Бенни</h3>
+          <p>Рассудительный работник магазина, который никак не может определиться с будущим и сменить роль вечного студента на реальную профессию. Присоединяется к беглецам, сам того не ожидая.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="ally">
+          <span class="person-tag">Спутница</span>
+          <h3>Гунилла и слониха Соня</h3>
+          <p>Решительная женщина с непростым характером и огромной привязанностью к своей ручной слонихе Соне. Соня становится самой неожиданной и грозной участницей побега.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="ally history">
+          <span class="person-tag">Старый друг</span>
+          <h3>Физик Попов и его сын Олег</h3>
+          <p>Советский учёный, пытавшийся завербовать Аллана в годы холодной войны, но вместо этого ставший его близким приятелем. Его сын Олег впоследствии помогает компании скрыться.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="history">
+          <span class="person-tag">XX век</span>
+          <h3>Гарри Трумэн</h3>
+          <p>Президент США, чья эпоха совпадает с самым неожиданным научным прорывом в биографии Аллана. В романе иронично показан как человек, зависящий от случайностей.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="history">
+          <span class="person-tag">XX век</span>
+          <h3>Иосиф Сталин и Мао Цзэдун</h3>
+          <p>Грозные правители XX века, с которыми судьба сводит простодушного шведа. Именно контраст между их суровой властью и бытовым спокойствием Аллана рождает главный комический эффект книги.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="history">
+          <span class="person-tag">XX век</span>
+          <h3>Роберт Оппенгеймер</h3>
+          <p>Руководитель американского атомного проекта, рядом с которым Аллан оказывается благодаря своим практическим познаниям в химии и взрывном деле.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="history">
+          <span class="person-tag">XX век</span>
+          <h3>Франсиско Франко и третья жена Мао</h3>
+          <p>Фигуры большой политики, чьи жизни неожиданно переплетаются с маршрутом Аллана. Спасение Франко и встречи в Китае становятся поворотными пунктами его одиссеи.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="foe">
+          <span class="person-tag">Преследователь</span>
+          <h3>Болт</h3>
+          <p>Молодой байкер и владелец злополучного чемодана на вокзале. Неосторожное доверие к безобидному старичку становится для него началом катастрофы.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="foe">
+          <span class="person-tag">Преследователь</span>
+          <h3>Щука и Лопух</h3>
+          <p>Подручные мафии, пытающиеся вернуть деньги любой ценой. Их суровая серьёзность постоянно разбивается о череду случайностей, слониху Соню и невозмутимость беглецов.</p>
+        </div>
+
+        <div class="person-card" data-filter-item="chars" data-tags="foe">
+          <span class="person-tag">Босс</span>
+          <h3>Пим</h3>
+          <p>Криминальный авторитет, которому предназначался чемодан с деньгами. Его далёкое убежище на Бали неожиданно оказывается финальной точкой всего путешествия.</p>
+        </div>
+      </div>
+    </article>
+    
+    <nav class="pager" aria-label="Переход между главами"><a class="pager-link prev" href="timeline.html">
+          <span class="pager-label">← Предыдущая глава</span>
+          <span class="pager-title">Сто лет в лицах и событиях</span>
+        </a><a class="pager-link next" href="themes.html">
+          <span class="pager-label">Следующая глава →</span>
+          <span class="pager-title">Устройство и интонация романа</span>
+        </a></nav>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Untold Archive</div>
+    <p style="margin:0;">Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</p>
+    <p style="margin:0;"><a class="footer-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+  </div>
+</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="reader.js"></script>
+</body>
+</html>

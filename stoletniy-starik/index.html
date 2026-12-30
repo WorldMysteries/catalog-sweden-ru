@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Столетний старик, который вылез в окно и исчез</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="index">
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">100</span>
+      <span>Столетний старик</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Разделы книги">
+      <a href="index.html" data-nav="index" class="active">Главная</a><a href="about.html" data-nav="about" class="">О книге</a><a href="plot.html" data-nav="plot" class="">Сюжет</a><a href="timeline.html" data-nav="timeline" class="">XX век</a><a href="characters.html" data-nav="characters" class="">Герои</a><a href="themes.html" data-nav="themes" class="">Смыслы</a><a href="quotes.html" data-nav="quotes" class="">Цитаты</a><a href="guide.html" data-nav="guide" class="">Кино и гид</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="bookmark-btn" title="Сохранить закладку">Закладка</button>
+      <button type="button" class="icon-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-panel">Вид</button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню">Меню</button>
+    </div>
+  </div>
+  <div class="reader-panel" id="reader-panel">
+    <div class="reader-panel-inner">
+      <div class="control-group">
+        <span class="control-label">Бумага:</span>
+        <button type="button" class="chip-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="chip-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="chip-btn" data-set-theme="dark">Ночь</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Размер:</span>
+        <button type="button" class="chip-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span id="font-size-val" style="min-width:42px;text-align:center;">18 пт</span>
+        <button type="button" class="chip-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Шрифт:</span>
+        <button type="button" class="chip-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="chip-btn" data-set-font="sans">Гротеск</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Строка:</span>
+        <button type="button" class="chip-btn" data-set-width="narrow">Уже</button>
+        <button type="button" class="chip-btn" data-set-width="normal">Обычно</button>
+        <button type="button" class="chip-btn" data-set-width="wide">Шире</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="page-shell">
+    
+    <section class="hero-card">
+      <div class="kicker">Юнас Юнассон · Читательское издание</div>
+      <h1>Столетний старик, который вылез в окно и исчез</h1>
+      <p class="subtitle">Хроника одного невероятного побега в тапочках и целого XX века, увиденного глазами аполитичного специалиста по взрывчатке Аллана Карлссона.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="about.html">Начать чтение →</a>
+        <a class="btn-secondary" href="timeline.html">Хронология XX века</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/window.jpg" alt="Пожилой мужчина в твидовом пиджаке и тапочках спокойно вылезает в окно шведского дома рядом с сиренью">
+        <figcaption class="figure-caption">День столетнего юбилея: пока в гостиной готовят торжественный обед, Аллан Карлссон выбирает окно и сад.</figcaption>
+      </figure>
+    </section>
+
+    <div class="resume-banner hidden" id="resume-banner">
+      <div><strong>Продолжить чтение:</strong> вы остановились на разделе «<span id="resume-title"></span>».</div>
+      <a class="btn-primary" id="resume-link" href="about.html" style="padding:0.48rem 1rem;font-size:0.84rem;">Вернуться</a>
+    </div>
+
+    <div class="reading-article">
+      <p class="dropcap">В день своего столетия Аллан Карлссон не стал дожидаться мэра, журналистов и праздничного торта. Он открыл окно первого этажа дома престарелых, перешагнул подоконник прямо в домашних тапочках и ушёл по садовой дорожке навстречу новой жизни. Через час у него окажется чужой чемодан, набитый деньгами, а по следу пойдут одновременно бандиты и полиция.</p>
+      <p>Этот читательский путеводитель собран как удобная книга для неторопливого чтения: здесь можно проследить историю создания романа Юнаса Юнассона, разобраться в переплетении двух временных линий, познакомиться со спутниками Аллана и великими политиками XX века, а также сравнить книгу с её экранизацией.</p>
+    </div>
+
+    <section class="chapter-grid" aria-label="Оглавление">
+      <a class="chapter-card" href="about.html">
+        <span class="chapter-num">Глава I</span>
+        <span class="chapter-title">О книге и авторе</span>
+        <p class="chapter-desc">Как бывший шведский журналист Юнас Юнассон в 2009 году написал сатирический бестселлер, покоривший мир.</p>
+        <span class="chapter-meta">4 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="plot.html">
+        <span class="chapter-num">Глава II</span>
+        <span class="chapter-title">Хроника побега</span>
+        <p class="chapter-desc">Сюжет в двух временах: автобус в никуда, роковой чемодан и воспоминания о столетии потрясений.</p>
+        <span class="chapter-meta">5 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="timeline.html">
+        <span class="chapter-num">Глава III</span>
+        <span class="chapter-title">Сто лет в лицах и событиях</span>
+        <p class="chapter-desc">Путешествие от 2 мая 1905 года до 2005-го: Испания, США, СССР, Китай, Париж и далёкий Бали.</p>
+        <span class="chapter-meta">5 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="characters.html">
+        <span class="chapter-num">Глава IV</span>
+        <span class="chapter-title">Действующие лица</span>
+        <p class="chapter-desc">Аллан, Юлиус, Бенни, Гунилла, слониха Соня, их преследователи и мировые лидеры ушедшей эпохи.</p>
+        <span class="chapter-meta">6 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="themes.html">
+        <span class="chapter-num">Глава V</span>
+        <span class="chapter-title">Устройство и интонация романа</span>
+        <p class="chapter-desc">Почему Аллана сравнивают со Швейком и Форрестом Гампом и в чём секрет скандинавской иронии.</p>
+        <span class="chapter-meta">4 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="quotes.html">
+        <span class="chapter-num">Глава VI</span>
+        <span class="chapter-title">Избранные фрагменты и заметки</span>
+        <p class="chapter-desc">Запоминающиеся интонации книги и личный блокнот читателя, сохраняющийся прямо на устройстве.</p>
+        <span class="chapter-meta">3 мин чтения →</span>
+      </a>
+      <a class="chapter-card" href="guide.html">
+        <span class="chapter-num">Глава VII</span>
+        <span class="chapter-title">Экранизация и круг чтения</span>
+        <p class="chapter-desc">Фильм 2013 года с Робертом Густафссоном, сиквел 2016 года и вопросы для обсуждения книги.</p>
+        <span class="chapter-meta">4 мин чтения →</span>
+      </a>
+    </section>
+    
+    
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Untold Archive</div>
+    <p style="margin:0;">Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</p>
+    <p style="margin:0;"><a class="footer-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+  </div>
+</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="reader.js"></script>
+</body>
+</html>

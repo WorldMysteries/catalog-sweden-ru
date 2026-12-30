@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сто лет в лицах и событиях — Столетний старик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="timeline">
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">100</span>
+      <span>Столетний старик</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Разделы книги">
+      <a href="index.html" data-nav="index" class="">Главная</a><a href="about.html" data-nav="about" class="">О книге</a><a href="plot.html" data-nav="plot" class="">Сюжет</a><a href="timeline.html" data-nav="timeline" class="active">XX век</a><a href="characters.html" data-nav="characters" class="">Герои</a><a href="themes.html" data-nav="themes" class="">Смыслы</a><a href="quotes.html" data-nav="quotes" class="">Цитаты</a><a href="guide.html" data-nav="guide" class="">Кино и гид</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="bookmark-btn" title="Сохранить закладку">Закладка</button>
+      <button type="button" class="icon-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-panel">Вид</button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню">Меню</button>
+    </div>
+  </div>
+  <div class="reader-panel" id="reader-panel">
+    <div class="reader-panel-inner">
+      <div class="control-group">
+        <span class="control-label">Бумага:</span>
+        <button type="button" class="chip-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="chip-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="chip-btn" data-set-theme="dark">Ночь</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Размер:</span>
+        <button type="button" class="chip-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span id="font-size-val" style="min-width:42px;text-align:center;">18 пт</span>
+        <button type="button" class="chip-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Шрифт:</span>
+        <button type="button" class="chip-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="chip-btn" data-set-font="sans">Гротеск</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Строка:</span>
+        <button type="button" class="chip-btn" data-set-width="narrow">Уже</button>
+        <button type="button" class="chip-btn" data-set-width="normal">Обычно</button>
+        <button type="button" class="chip-btn" data-set-width="wide">Шире</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="page-shell">
+    
+    <article class="reading-article">
+      <div class="kicker">Глава III · Век глазами очевидца</div>
+      <h1>Сто лет в лицах и событиях</h1>
+      <div class="meta-bar">
+        <span>От 1905 до 2005 года</span>
+        <span>·</span>
+        <span>Интерактивный фильтр</span>
+        <span>·</span>
+        <span>Время чтения: 5 мин</span>
+      </div>
+
+      <p>Одиссея Аллана Карлссона охватывает почти весь XX век. Переключайте эпохи ниже, чтобы проследить, как обычное любопытство и любовь к пороху превратили скромного шведа в участника мировой истории.</p>
+
+      <div class="filter-bar" data-filter-group="era">
+        <button type="button" class="chip-btn active" data-filter="all">Весь век</button>
+        <button type="button" class="chip-btn" data-filter="early">Ранние годы</button>
+        <button type="button" class="chip-btn" data-filter="war">1930–1940-е</button>
+        <button type="button" class="chip-btn" data-filter="cold">Холодная война</button>
+        <button type="button" class="chip-btn" data-filter="escape">2005 год</button>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-filter-item="era" data-tags="early">
+          <div class="timeline-year">2 мая 1905 · Швеция</div>
+          <h3 class="timeline-title">Рождение в Юксхюльте</h3>
+          <p>Аллан Эммануэль Карлссон появляется на свет в маленькой избушке на следующий день после того, как его мать участвовала в первомайской демонстрации. Денег не хватает, и уже с восьми лет мальчику приходится работать.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="early">
+          <div class="timeline-year">1910-е · Москва и Швеция</div>
+          <h3 class="timeline-title">Ранняя самостоятельность</h3>
+          <p>Отец Аллана уезжает в Россию и там погибает, а спустя два года уходит из жизни мать. Юный Карлссон остаётся один, учится ремеслу и открывает в себе талант к обращению со взрывчаткой. После несчастного случая с местным купцом его помещают в лечебницу.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="war">
+          <div class="timeline-year">Конец 1930-х · Испания</div>
+          <h3 class="timeline-title">Гражданская война и встреча с Франко</h3>
+          <p>Аллан отправляется туда, где можно взрывать мосты без лишних вопросов. Совершенно случайно он спасает жизнь генералу Франко, не придавая особого значения тому, на чьей стороне сражается.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="war">
+          <div class="timeline-year">1940-е · США</div>
+          <h3 class="timeline-title">Атомный проект</h3>
+          <p>Перебравшись в Америку, Карлссон оказывается рядом с Робертом Оппенгеймером и участвует в работе над атомной бомбой — просто потому, что ему нравится решать практические задачи с взрывчатыми веществами.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="cold">
+          <div class="timeline-year">Середина века · СССР и Азия</div>
+          <h3 class="timeline-title">Физик Попов, Сталин и Китай</h3>
+          <p>Советский учёный Попов увозит Аллана в СССР, где герой пересекается со Сталиным и переживает очередную череду невероятных злоключений. Позднее его путь проходит через Азию — вплоть до встречи с окружением Мао Цзэдуна и его третьей женой.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="cold">
+          <div class="timeline-year">1968–1980-е · Париж и Европа</div>
+          <h3 class="timeline-title">Двойная игра поневоле</h3>
+          <p>Переехав в Париж, Карлссон умудряется оказаться двойным агентом — одновременно для ЦРУ и КГБ — и снова встречает Попова и его сына Олега. Даже события, приведшие к падению Берлинской стены, не обходятся без их невольного участия.</p>
+        </div>
+
+        <div class="timeline-item" data-filter-item="era" data-tags="escape">
+          <div class="timeline-year">2005 · Швеция — Бали</div>
+          <h3 class="timeline-title">Столетний побег</h3>
+          <p>Оказавшись в доме престарелых, Аллан выбирается в окно в день юбилея, обзаводится чемоданом с деньгами, новыми друзьями и слонихой Соней — чтобы в итоге начать безмятежную жизнь на Бали.</p>
+        </div>
+      </div>
+    </article>
+    
+    <nav class="pager" aria-label="Переход между главами"><a class="pager-link prev" href="plot.html">
+          <span class="pager-label">← Предыдущая глава</span>
+          <span class="pager-title">Хроника побега</span>
+        </a><a class="pager-link next" href="characters.html">
+          <span class="pager-label">Следующая глава →</span>
+          <span class="pager-title">Действующие лица</span>
+        </a></nav>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Untold Archive</div>
+    <p style="margin:0;">Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</p>
+    <p style="margin:0;"><a class="footer-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+  </div>
+</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="reader.js"></script>
+</body>
+</html>

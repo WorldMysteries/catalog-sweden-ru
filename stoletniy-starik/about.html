@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О книге и авторе — Столетний старик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="about">
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">100</span>
+      <span>Столетний старик</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Разделы книги">
+      <a href="index.html" data-nav="index" class="">Главная</a><a href="about.html" data-nav="about" class="active">О книге</a><a href="plot.html" data-nav="plot" class="">Сюжет</a><a href="timeline.html" data-nav="timeline" class="">XX век</a><a href="characters.html" data-nav="characters" class="">Герои</a><a href="themes.html" data-nav="themes" class="">Смыслы</a><a href="quotes.html" data-nav="quotes" class="">Цитаты</a><a href="guide.html" data-nav="guide" class="">Кино и гид</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="bookmark-btn" title="Сохранить закладку">Закладка</button>
+      <button type="button" class="icon-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-panel">Вид</button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню">Меню</button>
+    </div>
+  </div>
+  <div class="reader-panel" id="reader-panel">
+    <div class="reader-panel-inner">
+      <div class="control-group">
+        <span class="control-label">Бумага:</span>
+        <button type="button" class="chip-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="chip-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="chip-btn" data-set-theme="dark">Ночь</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Размер:</span>
+        <button type="button" class="chip-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span id="font-size-val" style="min-width:42px;text-align:center;">18 пт</span>
+        <button type="button" class="chip-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Шрифт:</span>
+        <button type="button" class="chip-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="chip-btn" data-set-font="sans">Гротеск</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Строка:</span>
+        <button type="button" class="chip-btn" data-set-width="narrow">Уже</button>
+        <button type="button" class="chip-btn" data-set-width="normal">Обычно</button>
+        <button type="button" class="chip-btn" data-set-width="wide">Шире</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="page-shell">
+    
+    <article class="reading-article">
+      <div class="kicker">Глава I · История издания</div>
+      <h1>О книге и авторе</h1>
+      <div class="meta-bar">
+        <span>Юнас Юнассон</span>
+        <span>·</span>
+        <span>Первая публикация: 2009</span>
+        <span>·</span>
+        <span>Время чтения: 4 мин</span>
+      </div>
+
+      <p class="dropcap">Шведский писатель Юнас Юнассон родился 6 июля 1961 года в Векшё. До того как стать автором одного из самых узнаваемых романов XXI века, он долгое время работал журналистом, медиа-консультантом и телевизионным продюсером. Дебютная книга «Столетний старик, который вылез в окно и исчез» (в оригинале — <em>Hundraåringen som klev ut genom fönstret och försvann</em>) вышла в твёрдом переплёте 9 сентября 2009 года.</p>
+
+      <p>Любопытно, что поначалу шведская пресса почти не заметила дебюта. Успех пришёл благодаря читателям — книга разошлась из уст в уста, превратившись в настоящий культурный феномен. Аудиоверсия, начитанная актёром Бьёрном Гранатом, получила в 2010 году шведскую премию <em>Iris Ljudbokspris</em>.</p>
+
+      <div class="facts-row">
+        <div class="fact-box">
+          <div class="fact-value">2009</div>
+          <div class="fact-label">год выхода в Швеции</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-value">2011</div>
+          <div class="fact-label">русское издание</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-value">30+</div>
+          <div class="fact-label">языков перевода</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-value">20+</div>
+          <div class="fact-label">студий хотели права на фильм</div>
+        </div>
+      </div>
+
+      <h2>Два названия в русском переводе</h2>
+      <p>На русском языке роман впервые вышел в 2011 году в издательствах «Астрель» и CORPUS в переводе Екатерины Максимовны Чевкиной. Российские читатели часто встречают книгу под названием <strong>«Сто лет и чемодан денег в придачу»</strong>, тогда как дословный перевод шведского заглавия — <strong>«Столетний старик, который вылез в окно и исчез»</strong> — закрепился прежде всего благодаря знаменитой экранизации 2013 года.</p>
+
+      <div class="callout">
+        <div class="callout-title">О переводе и языке</div>
+        <p style="margin:0;">Юнассон пишет в ироничной, слегка сказочной манере, смешивая суховатую хронику мировых катастроф с шведской провинциальной обыденностью. В тексте нередко встречаются народные присловья и нарочитая невозмутимость рассказчика, когда самые абсурдные события подаются как само собой разумеющиеся.</p>
+      </div>
+
+      <h2>Жизнь после дебюта</h2>
+      <p>После ошеломительного успеха первого романа Юнассон продолжил работать в жанре сатирической авантюрной прозы. В 2013 году вышла книга «Девочка, которая спасла шведского короля» — столь же изобретательная история с королевской семьёй, спецагентами и невероятными совпадениями. За ней последовали другие романы, но именно столетний Аллан Карлссон остался главным литературным символом автора.</p>
+    </article>
+    
+    <nav class="pager" aria-label="Переход между главами"><a class="pager-link prev" href="index.html">
+          <span class="pager-label">← Предыдущая глава</span>
+          <span class="pager-title">Столетний старик, который вылез в окно и исчез</span>
+        </a><a class="pager-link next" href="plot.html">
+          <span class="pager-label">Следующая глава →</span>
+          <span class="pager-title">Хроника побега</span>
+        </a></nav>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Untold Archive</div>
+    <p style="margin:0;">Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</p>
+    <p style="margin:0;"><a class="footer-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+  </div>
+</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="reader.js"></script>
+</body>
+</html>

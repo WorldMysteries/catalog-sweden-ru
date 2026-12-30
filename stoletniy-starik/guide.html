@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экранизация и круг чтения — Столетний старик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="guide">
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">100</span>
+      <span>Столетний старик</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Разделы книги">
+      <a href="index.html" data-nav="index" class="">Главная</a><a href="about.html" data-nav="about" class="">О книге</a><a href="plot.html" data-nav="plot" class="">Сюжет</a><a href="timeline.html" data-nav="timeline" class="">XX век</a><a href="characters.html" data-nav="characters" class="">Герои</a><a href="themes.html" data-nav="themes" class="">Смыслы</a><a href="quotes.html" data-nav="quotes" class="">Цитаты</a><a href="guide.html" data-nav="guide" class="active">Кино и гид</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="bookmark-btn" title="Сохранить закладку">Закладка</button>
+      <button type="button" class="icon-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-panel">Вид</button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню">Меню</button>
+    </div>
+  </div>
+  <div class="reader-panel" id="reader-panel">
+    <div class="reader-panel-inner">
+      <div class="control-group">
+        <span class="control-label">Бумага:</span>
+        <button type="button" class="chip-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="chip-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="chip-btn" data-set-theme="dark">Ночь</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Размер:</span>
+        <button type="button" class="chip-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+        <span id="font-size-val" style="min-width:42px;text-align:center;">18 пт</span>
+        <button type="button" class="chip-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Шрифт:</span>
+        <button type="button" class="chip-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="chip-btn" data-set-font="sans">Гротеск</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Строка:</span>
+        <button type="button" class="chip-btn" data-set-width="narrow">Уже</button>
+        <button type="button" class="chip-btn" data-set-width="normal">Обычно</button>
+        <button type="button" class="chip-btn" data-set-width="wide">Шире</button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="page-shell">
+    
+    <article class="reading-article">
+      <div class="kicker">Глава VII · После прочтения</div>
+      <h1>Экранизация и круг чтения</h1>
+      <div class="meta-bar">
+        <span>Фильм 2013 года и продолжение</span>
+        <span>·</span>
+        <span>Вопросы для клуба</span>
+        <span>·</span>
+        <span>Время чтения: 4 мин</span>
+      </div>
+
+      <p class="dropcap">В 2013 году роман получил яркую экранизацию, снятую шведским режиссёром Феликсом Хернгреном. Картина стала большим международным хитом и познакомила с историей Аллана миллионы зрителей, которые прежде не держали книгу в руках.</p>
+
+      <h2>Фильм 2013 года в цифрах</h2>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Параметр</th>
+              <th>Сведения о фильме</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Название</td>
+              <td>Столетний старик, который вылез в окно и исчез (2013)</td>
+            </tr>
+            <tr>
+              <td>Режиссёр</td>
+              <td>Феликс Хернгрен</td>
+            </tr>
+            <tr>
+              <td>В главной роли</td>
+              <td>Роберт Густафссон (Аллан Карлссон)</td>
+            </tr>
+            <tr>
+              <td>Длительность</td>
+              <td>114 минут</td>
+            </tr>
+            <tr>
+              <td>Бюджет</td>
+              <td>63 млн шведских крон (около 9 млн долларов)</td>
+            </tr>
+            <tr>
+              <td>Мировые сборы</td>
+              <td>51 млн долларов</td>
+            </tr>
+            <tr>
+              <td>Композитор</td>
+              <td>Матти Бюе</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Исполнитель главной роли Роберт Густафссон вспоминал, что ради образа столетнего старика ему приходилось проводить в сложном гриме многие часы подряд — в отдельные дни работа гримёров начиналась около двух часов ночи.</p>
+
+      <h2>Продолжение 2016 года</h2>
+      <p>В 2016 году вышел кино-сиквел — <strong>«Стооднолетний старик, который не заплатил и исчез»</strong> (также встречается вариант «Стооднолетний старик, который сбежал, не заплатив по счёту»). Он продолжает авантюрную линию Аллана, перенося героя в новые страны и комические переделки.</p>
+
+      <h2>Вопросы для обсуждения книги</h2>
+      <p>Если вы читаете роман в компании друзей или в книжном клубе, вот несколько тем для разговора:</p>
+      <div class="callout">
+        <p style="margin-bottom:0.65rem;">1. Как вы думаете, Аллан Карлссон — просто счастливчик или человек с редким внутренним талантом не усложнять себе жизнь?</p>
+        <p style="margin-bottom:0.65rem;">2. Помогает ли юмор Юнассона по-новому взглянуть на трагические страницы XX века или, наоборот, нарочно дистанцирует от них?</p>
+        <p style="margin-bottom:0.65rem;">3. Чей характер в «команде побега» — Юлиуса, Бенни или Гуниллы — сильнее всего меняется к финалу?</p>
+        <p style="margin:0;">4. Что сильнее отличается в фильме 2013 года по сравнению с книгой — интонация или последовательность исторических встреч?</p>
+      </div>
+    </article>
+    
+    <nav class="pager" aria-label="Переход между главами"><a class="pager-link prev" href="quotes.html">
+          <span class="pager-label">← Предыдущая глава</span>
+          <span class="pager-title">Избранные фрагменты и заметки</span>
+        </a></nav>
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Untold Archive</div>
+    <p style="margin:0;">Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.</p>
+    <p style="margin:0;"><a class="footer-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">UntoldArchive.com/ru</a></p>
+  </div>
+</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="reader.js"></script>
+</body>
+</html>
