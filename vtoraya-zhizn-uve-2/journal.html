@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Читательский дневник — Вторая жизнь Уве | Untold Archive</title>
+  <link rel="stylesheet" href="assets/reader.css" />
+</head>
+<body
+  data-chapter-slug=""
+  data-chapter-title=""
+  data-prev-href="notes.html"
+  data-next-href="index.html"
+>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">У</span>
+        <span>
+          <div class="brand-title">Вторая жизнь Уве</div>
+          <div class="brand-sub">Фредрик Бакман · Вторая жизнь Уве</div>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Навигация издания">
+        <a class="nav-pill " href="index.html">Оглавление</a>
+        <a class="nav-pill " href="characters.html">Герои и карта</a>
+        <a class="nav-pill " href="notes.html">Хроника и реалии</a>
+        <a class="nav-pill active" href="journal.html">Дневник</a>
+        <button id="btn-cycle-theme" type="button" class="ctrl-btn" onclick="window.oveCycleTheme()">Тема: Бумага</button>
+      </nav>
+    </div>
+    <div class="progress-track"><div id="reading-progress-bar" class="progress-bar"></div></div>
+  </header>
+
+  
+
+  <main class="chapter-shell">
+    
+  <header class="chapter-hero">
+    <div class="chapter-hero-body">
+      <span class="chapter-badge" style="background:var(--accent-brass)">Личный архив читателя</span>
+      <h1 class="chapter-title">Читательский дневник</h1>
+      <p class="chapter-subtitle">Ваши сохранённые закладки и цитаты из глав книги.</p>
+    </div>
+  </header>
+  <div id="journal-list" class="card-grid"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var container = document.getElementById('journal-list');
+      var items = [];
+      try { items = JSON.parse(localStorage.getItem('ove_reader_bookmarks_v1') || '[]'); } catch (e) {}
+      if (!items.length) {
+        container.innerHTML = '<div class="info-card" style="grid-column:1/-1;"><h3 style="font-family:Cormorant Garamond,serif;font-size:26px;margin:0 0 8px;">Пока нет сохранённых цитат</h3><p style="margin:0 0 14px;color:var(--ink-secondary);">Нажмите на любой абзац во время чтения главы, чтобы сохранить его в свой читательский дневник.</p><a class="archive-link" href="prologue.html">Перейти к Прологу →</a></div>';
+        return;
+      }
+      container.innerHTML = items.map(function (item) {
+        return '<article class="info-card" style="border-left:4px solid var(--accent-brass);">' +
+          '<div style="font-size:12px;font-weight:700;color:var(--accent-saab);margin-bottom:8px;">' + item.chapterTitle + '</div>' +
+          '<blockquote style="margin:0 0 10px;font-family:Literata,serif;font-size:15px;">«' + item.excerpt + '»</blockquote>' +
+          (item.note ? '<p style="font-size:13px;color:var(--ink-secondary);margin:0 0 10px;"><strong>Заметка:</strong> ' + item.note + '</p>' : '') +
+          '<a class="nav-pill" href="' + item.chapterSlug + '">Открыть главу →</a>' +
+        '</article>';
+      }).join('');
+    });
+  </script>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="brand-title" style="font-size:26px;">Вторая жизнь Уве</div>
+        <p style="font-size:14px; color: var(--ink-secondary); margin-top:8px;">
+          Фредрик Бакман · Многостраничное книжное издание для вдумчивого чтения.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; font-size:12px; font-weight:600;">
+          <a class="nav-pill" href="index.html">Обложка</a>
+          <a class="nav-pill" href="prologue.html">Пролог</a>
+          <a class="nav-pill" href="chapter-5.html">Глава V</a>
+          <a class="nav-pill" href="epilogue.html">Эпилог</a>
+          <a class="nav-pill" href="characters.html">Герои</a>
+          <a class="nav-pill" href="notes.html">Реалии</a>
+          <a class="nav-pill" href="journal.html">Дневник</a>
+        </div>
+      </div>
+      <div class="archive-box">
+        <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-falu);">
+          Библиотечная коллекция
+        </div>
+        <p style="margin:8px 0 0; font-size:14px; line-height:1.55;">
+          Из библиотеки <strong>Untold Archive</strong> — каталог нерассказанных историй: тайны, расследования, космос, кино.
+        </p>
+        <a class="archive-link" href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer">
+          UntoldArchive.com/ru ↗
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Фредрик Бакман · «Вторая жизнь Уве» — издание для чтения.</span>
+      <span>Из библиотеки <a href="https://UntoldArchive.com/ru" target="_blank" rel="noopener noreferrer" style="color:var(--accent-saab); font-weight:700; text-decoration:underline;">Untold Archive (UntoldArchive.com/ru)</a> — каталог нерассказанных историй: тайны, расследования, космос, кино.</span>
+    </div>
+  </footer>
+  <script src="assets/reader.js"></script>
+</body>
+</html>
